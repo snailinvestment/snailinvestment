@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球宏观周报 | 2026年12月第4周复盘与12月第5周展望 | 蜗牛鸟投资</title>
+<style>
+
+
+  :root{
+    --bg:#f7f5f1; --card:#ffffff; --ink:#1f2420; --ink-soft:#5b6058;
+    --line:#e4e0d8; --accent:#8a6d3b; --accent-2:#3d5a4c; --red:#b5453c;
+    --green:#3d7a56; --amber:#c08a2e; --navy:#2f4457;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; font-family:"Songti SC","STSong","Noto Serif SC",serif, "PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.7; font-size:15px;
+  }
+  .masthead{
+    background:linear-gradient(135deg,#22301f 0%,#2f4437 60%,#3d5a4c 100%);
+    color:#f2efe6; padding:34px 6vw 26px;
+    border-bottom:4px solid var(--accent);
+  }
+  .masthead-top{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:14px;}
+  .brand{font-size:13px; letter-spacing:3px; opacity:.85; text-transform:uppercase;}
+  .brand b{color:#e7d7b0;}
+  .masthead h1{font-size:clamp(22px,3vw,32px); margin:10px 0 6px; font-weight:700; letter-spacing:1px;}
+  .masthead .sub{font-size:14px; opacity:.88; max-width:760px;}
+  .masthead-meta{text-align:right; font-size:12.5px; opacity:.8; line-height:1.6;}
+  .alert-banner{
+    margin-top:18px; background:rgba(181,69,60,.16); border:1px solid rgba(231,145,130,.5);
+    border-radius:6px; padding:12px 16px; font-size:13.5px; display:flex; gap:10px; align-items:flex-start;
+  }
+  .alert-banner .tag{
+    background:var(--red); color:#fff; font-size:11px; padding:2px 8px; border-radius:3px;
+    font-weight:700; letter-spacing:1px; flex-shrink:0; margin-top:2px;
+  }
+
+  nav.sticky{
+    position:sticky; top:0; z-index:50; background:#fdfcfa; border-bottom:1px solid var(--line);
+    box-shadow:0 2px 8px rgba(0,0,0,.04);
+  }
+  nav.sticky .wrap{display:flex; gap:2px; overflow-x:auto; padding:0 6vw;}
+  nav.sticky a{
+    white-space:nowrap; padding:13px 14px; font-size:13px; color:var(--ink-soft); text-decoration:none;
+    border-bottom:3px solid transparent; font-weight:600;
+  }
+  nav.sticky a:hover{color:var(--accent); border-bottom-color:var(--accent);}
+
+  main{max-width:1120px; margin:0 auto; padding:0 6vw 60px;}
+  section{padding-top:34px; scroll-margin-top:52px;}
+  h2.sec-title{
+    font-size:20px; margin:0 0 4px; color:var(--navy); display:flex; align-items:center; gap:10px;
+  }
+  h2.sec-title .num{
+    background:var(--navy); color:#fff; width:26px; height:26px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; font-size:13px; flex-shrink:0;
+  }
+  .sec-desc{color:var(--ink-soft); font-size:13.5px; margin:0 0 18px; padding-left:36px;}
+  h3{font-size:16px; color:var(--accent-2); margin:22px 0 10px;}
+
+  .kpi-grid{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-top:6px;
+  }
+  .kpi{
+    background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 14px 12px;
+    border-top:3px solid var(--accent);
+  }
+  .kpi .label{font-size:11.5px; color:var(--ink-soft); letter-spacing:.5px;}
+  .kpi .value{font-size:20px; font-weight:700; margin:4px 0 2px; color:var(--ink);}
+  .kpi .delta{font-size:12px; font-weight:600;}
+  .up{color:var(--red);} .down{color:var(--green);} .flat{color:var(--ink-soft);}
+
+  table{width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px; background:var(--card);}
+  caption{text-align:left; font-size:12px; color:var(--ink-soft); margin-bottom:6px;}
+  th{
+    background:#eef0e9; color:var(--navy); text-align:left; padding:9px 10px; font-weight:700;
+    border-bottom:2px solid var(--line); white-space:nowrap;
+  }
+  td{padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tr:hover td{background:#faf9f5;}
+
+  .callout{
+    background:#fbf8f0; border-left:4px solid var(--amber); padding:12px 16px; border-radius:4px;
+    font-size:13.5px; margin:14px 0;
+  }
+  .callout.risk{border-left-color:var(--red); background:#fbf1ef;}
+  .callout.data{border-left-color:var(--navy); background:#eef2f5;}
+  .callout.corr{border-left-color:var(--accent); background:#faf6ee;}
+
+  .card{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px 22px; margin:14px 0;}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+  @media (max-width:820px){.grid2,.grid3{grid-template-columns:1fr;}}
+
+  .scenario{border-radius:10px; padding:16px 18px; border:1px solid var(--line);}
+  .scenario.bull{border-top:4px solid var(--green);}
+  .scenario.base{border-top:4px solid var(--navy);}
+  .scenario.bear{border-top:4px solid var(--red);}
+  .scenario h4{margin:0 0 6px; display:flex; justify-content:space-between; align-items:center; font-size:15px;}
+  .scenario ul{margin:8px 0 0; padding-left:18px; font-size:13px;}
+  .scenario li{margin-bottom:5px;}
+
+  .driver-header{
+    display:flex; align-items:center; gap:10px; background:#f0eee2; padding:10px 16px; border-radius:8px 8px 0 0;
+    border:1px solid var(--line); border-bottom:none;
+  }
+  .driver-header .icon{font-size:20px;}
+  .driver-body{border:1px solid var(--line); border-radius:0 0 8px 8px; padding:16px; background:var(--card); margin-bottom:18px;}
+
+  .footer-disclaimer{
+    margin-top:50px; padding-top:22px; border-top:1px solid var(--line); font-size:11.5px; color:var(--ink-soft); line-height:1.8;
+  }
+  .footer-disclaimer .fname{font-weight:700; color:var(--accent-2);}
+
+  .src{font-size:11.5px; color:#8b9186;}
+
+  .chartbox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:16px 0;}
+  .chartbox svg{width:100%;height:auto;display:block;}
+  .chart-title{font-size:13px;color:var(--ink-soft);margin:0 0 8px;}
+  .legend{font-size:11.5px;color:var(--ink-soft);margin-top:6px;display:flex;gap:16px;flex-wrap:wrap;}
+  .legend i{display:inline-block;width:12px;height:3px;margin-right:5px;vertical-align:middle;}
+  .ev{display:inline-block;font-size:10.5px;padding:1px 6px;border-radius:10px;border:1px solid;white-space:nowrap;font-weight:600;}
+  .ev-o{color:#2f4457;border-color:#c9d5df;background:#eef2f5;}
+  .ev-m{color:#8a6d3b;border-color:#dfd2b5;background:#faf6ee;}
+  .ev-f{color:#3d7a56;border-color:#c4d9cb;background:#f0f6f2;}
+  .ev-a{color:#7a5a5a;border-color:#ddc9c9;background:#f8f1f1;}
+  .ev-d{color:#6a6f66;border-color:#d8d8d2;background:#f5f5f1;}
+  td.evcell,th.evcell{white-space:nowrap;}
+  a{color:var(--navy);text-decoration:underline;}
+  a:hover{color:var(--accent);}
+  .overview{display:block;padding:14px 16px 16px;}
+  .ov-head{display:flex;align-items:center;gap:10px;margin-bottom:11px;}
+  .ov-head .tag{margin-top:0;}
+  .ov-sub{font-size:11.5px;opacity:.72;letter-spacing:.5px;}
+  .ov-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+  .ov-item{display:grid;grid-template-columns:26px 1fr;gap:10px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.17);border-radius:5px;padding:9px 12px;}
+  .ov-num{font-size:13px;font-weight:800;color:#e7d7b0;line-height:1.55;}
+  .ov-item b{display:block;font-size:13px;color:#f6e9c8;margin-bottom:3px;letter-spacing:.3px;}
+  .ov-item p{margin:0;font-size:12.5px;line-height:1.62;color:#f2efe6;}
+  .masthead-top{display:block;}
+  .masthead-meta{text-align:left;margin-top:10px;max-width:1000px;}
+  .scenario h4 span:last-child{font-size:10px;}
+  @media(max-width:700px){.ov-item{grid-template-columns:1fr;gap:2px;}.ov-num{display:none;}}
+
+
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-top">
+    <div>
+      <div class="brand">蜗牛鸟投资 <b>Snail-Bird Investment</b> · 全球宏观研究组</div>
+      <h1>全球宏观周报：核心通胀再抬升、10年期美债破5%与AI硬件去估值</h1>
+      <div class="sub">2026年12月第4周（12.21–12.25）复盘 ｜ 12月第5周（12.28–2027.1.1）展望 —— 冲击·宏观变量·资产价格三层传导框架</div>
+    </div>
+    <div class="masthead-meta">
+      数据区间：2026年12月21日–12月25日（周度涨跌以12月18日收盘为基准回算；美股、港股因圣诞假期截至12月24日）<br>
+      数据截止：2026年12月26日 12:00（GMT+8）<br>
+      数据源：美国经济分析局、美国人口普查局、美国劳工部、日本总务省、日本央行、欧洲央行、中国人民银行、国家统计局、中国财政部、中国证监会、商务部、CME FedWatch、ICE、NYMEX、COMEX、LME、Westock Data、WiseView、Investing.com、CBOE、BTC123、东方财富、新华财经、财联社、华尔街见闻、证券时报。来源索引与复现路径见文末。
+    </div>
+  </div>
+  <div class="alert-banner overview">
+    <div class="ov-head"><span class="tag">本周概览</span><span class="ov-sub">冲击 · 宏观变量 · 资产价格</span></div>
+    <ol class="ov-list">
+      <li class="ov-item"><span class="ov-num">01</span><div><b>通胀回落停滞，核心读数抬升</b><p>美国11月PCE同比3.8%、环比0.1%，核心PCE同比升至3.4%，为2023年11月以来最高，环比0.2%；服务价格同比3.7%，能源与汽油价格回落是整体读数降温的主要来源。三季度实际GDP终值维持4.3%，但11月耐用品订单环比-1.6%、核心资本品订单-1.5%，消费信心降至92.2，增长韧性与前瞻需求走弱并存。</p></div></li>
+      <li class="ov-item"><span class="ov-num">02</span><div><b>10年期美债破5%，美元却结束八周连涨</b><p>10年期美债收益率收于5.028%，周升约5个基点；2年期4.851%、30年期5.432%，分别周升约4和6个基点。CME FedWatch显示2027年1月加息25个基点概率约85%。同期美元指数回落0.17%至106.11，利率上行与美元走弱并行，市场将年末头寸调整、流动性变薄与中美经贸安排延期列为主要背景解释。</p></div></li>
+      <li class="ov-item"><span class="ov-num">03</span><div><b>美股上涨由轮动驱动，AI硬件承压</b><p>标普500周涨1.78%、道指涨1.95%、纳指涨1.20%，VIX降至14.82；但费城半导体指数周跌4.43%，30只成分股仅4只上涨，美光跌5.73%、AMD跌6.19%。通信服务、能源、工业与金融领涨，科技是唯一下跌的主要板块。美《2026年出口管制现代化法案》推进与中美经贸安排延长至2027年7月10日并行，风险偏好呈现“宏观缓和、产业管制”的分层。</p></div></li>
+      <li class="ov-item"><span class="ov-num">04</span><div><b>日本通胀再破3%，加息节奏纳入AI变量</b><p>东京12月核心CPI同比3.1%，为2025年6月以来首次回到3%上方，能源价格同比12.9%；核心核心CPI 2.6%。日本央行行长植田和男将AI列为判断加息时机与步伐的重要检查点，但未给出下次加息时点。美元兑日元161.87，接近周内高位162.04，日元对美元仍弱。</p></div></li>
+      <li class="ov-item"><span class="ov-num">05</span><div><b>中国政策底延续，成长估值继续出清</b><p>12月LPR连续19个月不变；全国财政工作会议提出2027年财政政策更加积极有效，央行四季度例会延续适度宽松，证监会推动更多增量政策与稳市机制。A股缩量分化，上证周跌1.71%、创业板跌6.37%、科创50跌8.13%，日均成交1.3144万亿元；港股恒指涨3.14%，南向资金仍净卖出13.16亿港元。</p></div></li>
+      <li class="ov-item"><span class="ov-num">06</span><div><b>大宗分化，比特币反弹</b><p>现货黄金周跌0.6%，连续第三周收低；布伦特涨0.9%、WTI跌0.4%，油价周内冲高后回吐；COMEX铜涨1.34%，智利Los Bronces铜矿停产延长提供支撑；LME铝跌5.8%至2,582.50美元/吨，为2025年9月以来新低，LME月内四次下调铝升水上限与延期交割费率、库存回升构成主要拖累。比特币由45,702.83美元升至49,856.13美元，周涨9.09%，年内仍跌约43%。</p></div></li>
+    </ol>
+  </div>
+</header>
+
+<nav class="sticky">
+  <div class="wrap">
+    <a href="#pce">① 美国通胀</a>
+    <a href="#rates">② 利率定价</a>
+    <a href="#fx">③ 美元外汇</a>
+    <a href="#us">④ 美股结构</a>
+    <a href="#japan">⑤ 日本</a>
+    <a href="#china-policy">⑥ 中国政策</a>
+    <a href="#cnasset">⑦ 中国资产</a>
+    <a href="#europe">⑧ 欧洲</a>
+    <a href="#commodity">⑨ 大宗商品</a>
+    <a href="#crypto">⑩ 加密资产</a>
+    <a href="#recap">复盘小结</a>
+    <a href="#review">情景回顾</a>
+    <a href="#scenario">事件树</a>
+    <a href="#levels">监测位</a>
+    <a href="#alloc">条件性观点</a>
+    <a href="#risk">风险登记册</a>
+    <a href="#outlook">下周展望</a>
+    <a href="#appendix">口径附录</a>
+    <a href="#sources">来源索引</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="kpi">
+  <h2 class="sec-title"><span class="num">•</span>本周KPI速览（2026.12.21–12.25）</h2>
+  <p class="sec-desc">官方统计、市场收盘、期货隐含与分析判断分列；涨跌方向按中国市场习惯标注</p>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="label">美国核心PCE同比</div><div class="value">3.4%</div><div class="delta">11月；环比+0.2%；2023年11月以来最高</div></div>
+    <div class="kpi"><div class="label">美国PCE同比</div><div class="value">3.8%</div><div class="delta">环比+0.1%；10月上修至3.9%</div></div>
+    <div class="kpi"><div class="label">美国三季度GDP终值</div><div class="value">4.3%</div><div class="delta">年化季率；Q2为2.2%</div></div>
+    <div class="kpi"><div class="label">10年期美债</div><div class="value up">5.028%</div><div class="delta">周约+5bp；升破5%</div></div>
+    <div class="kpi"><div class="label">2年期美债</div><div class="value up">4.851%</div><div class="delta">周约+4bp；1月加息概率约85%</div></div>
+    <div class="kpi"><div class="label">美元指数</div><div class="value down">106.11</div><div class="delta">周-0.17%；终结八周连涨</div></div>
+    <div class="kpi"><div class="label">标普500</div><div class="value up">7,430.93</div><div class="delta">周+1.78%；VIX 14.82</div></div>
+    <div class="kpi"><div class="label">纳斯达克</div><div class="value up">25,187.15</div><div class="delta">周+1.20%；连涨第二周</div></div>
+    <div class="kpi"><div class="label">费城半导体</div><div class="value down">9,743.25</div><div class="delta">周-4.43%；30只成分股仅4只上涨</div></div>
+    <div class="kpi"><div class="label">美元/日元</div><div class="value">161.87</div><div class="delta">周内高162.04；基本持平</div></div>
+    <div class="kpi"><div class="label">离岸人民币</div><div class="value">6.6799</div><div class="delta">USD/CNH周-0.48%，人民币升值</div></div>
+    <div class="kpi"><div class="label">布伦特2月</div><div class="value up">90.80</div><div class="delta">周+0.9%；WTI 2月周-0.4%</div></div>
+    <div class="kpi"><div class="label">现货黄金</div><div class="value down">3,636.76</div><div class="delta">周-0.6%；连跌三周</div></div>
+    <div class="kpi"><div class="label">比特币</div><div class="value up">49,856.13</div><div class="delta">周+9.09%；年内约-43%</div></div>
+    <div class="kpi"><div class="label">上证指数</div><div class="value down">3,557.74</div><div class="delta">周-1.71%；日均成交1.3144万亿</div></div>
+  </div>
+  <p class="src">收益率周变动按纽约尾盘同源或同口径序列汇总，取整至基点；美股、港股周度基准为12月18日收盘，因圣诞假期截至12月24日；A股截至12月25日。商品按注明合约与现货口径分列，不同合约不直接相减。<span class="ev ev-m">市场</span></p>
+</section>
+
+<section id="pce">
+  <h2 class="sec-title"><span class="num">1</span>美国通胀：整体降温、核心升温，服务价格黏性未解</h2>
+  <p class="sec-desc">能源与汽油价格压低整体读数，核心PCE同比升至3.4%，服务与住房项仍是主要支撑</p>
+  <table>
+    <caption>11月PCE物价指数｜<span class="ev ev-o">官方</span> 美国经济分析局12月23日发布</caption>
+    <tr><th>指标</th><th>11月读数</th><th>10月/前值</th><th>口径与含义</th></tr>
+    <tr><td>PCE物价指数同比</td><td>+3.8%</td><td>+3.9%（由3.8%上修）</td><td>整体通胀仍高于2%目标；同比回落主要来自能源与基数</td></tr>
+    <tr><td>PCE物价指数环比</td><td>+0.1%</td><td>+0.3%</td><td>单月涨幅明显放缓；按单月折年约1.2%</td></tr>
+    <tr><td>核心PCE同比</td><td>+3.4%</td><td>+3.3%</td><td>2023年11月以来最高；连续第三个月上行</td></tr>
+    <tr><td>核心PCE环比</td><td>+0.2%</td><td>+0.3%</td><td>7月以来最低单月；按单月折年约2.4%</td></tr>
+    <tr><td>服务价格</td><td>环比+0.3%、同比+3.7%</td><td>同比3.6%</td><td>2025年1月以来最高；住房、餐饮住宿与运输服务是主要支撑</td></tr>
+    <tr><td>商品价格</td><td>环比-0.6%</td><td>+0.4%</td><td>非耐用品-0.7%；耐用品-0.2%</td></tr>
+    <tr><td>能源与汽油</td><td>能源-4.6%、汽油-8.1%</td><td>—</td><td>整体读数降温的主要来源，服务项未同步回落</td></tr>
+    <tr><td>个人收入与消费</td><td>收入+0.3%、名义消费+0.4%、实际消费+0.3%</td><td>实际消费前值-0.1%</td><td>储蓄率4.2%；实际购买力温和修复</td></tr>
+  </table>
+  <p>11月通胀数据呈现“整体降温、核心升温”的组合。整体PCE环比仅涨0.1%，汽油价格下跌8.1%、能源分项下跌4.6%，商品价格环比转负；但服务价格环比维持0.3%，同比升至3.7%，核心PCE同比进一步升至3.4%。按单月环比简单折年，整体与核心分别约1.2%和2.4%，核心仍高于2%目标，且服务价格的黏性并未因能源回落而缓解。<span class="ev ev-o">官方</span><span class="ev ev-a">分析判断</span></p>
+  <div class="callout">
+    <b>口径边界：</b>核心PCE同比3.4%受去年同期低基数影响，单月折年2.4%与同比3.4%并不矛盾，二者分别反映边际动能与年度累计。住房项环比约0.25%，租金与业主等价租金保持正增长；餐饮住宿、运输服务环比加快至0.8%，说明服务价格的支撑来自多个分项，不能归因于单一房租。不同调查对核心PCE同比的预期存在3.3%与3.4%两种口径，分析以官方读数为准，不将预期差作为主要结论。<span class="ev ev-o">官方</span><span class="ev ev-a">分析判断</span>
+  </div>
+  <table>
+    <caption>三季度GDP终值与增长结构｜<span class="ev ev-o">官方</span> 美国经济分析局12月23日发布</caption>
+    <tr><th>指标</th><th>终值</th><th>前值/修正</th><th>解读</th></tr>
+    <tr><td>实际GDP年化季率</td><td>+4.3%</td><td>二修4.3%；Q2为2.2%</td><td>三年最快增速；与二次估算持平</td></tr>
+    <tr><td>个人消费支出</td><td>+3.9%</td><td>二修4.2%（下修）</td><td>服务消费由3.9%下修至3.6%，商品消费仍有韧性</td></tr>
+    <tr><td>非住宅固定投资</td><td>+15.4%</td><td>设备投资+22.0%</td><td>AI相关设备与数据中心投资是主要拉动</td></tr>
+    <tr><td>私人库存变化</td><td>拉动1.82个百分点</td><td>二修1.64个百分点</td><td>库存贡献上修，增长质量对库存依赖上升</td></tr>
+    <tr><td>净出口</td><td>拖累3.14个百分点</td><td>出口-5.1%、进口+18.9%</td><td>进口大幅增长，内需强于外需</td></tr>
+    <tr><td>核心PCE物价指数（年化季率）</td><td>+2.6%</td><td>由2.5%上修</td><td>三季度价格压力较二修略有增强</td></tr>
+  </table>
+  <p>三季度GDP终值确认美国经济在AI设备投资与消费支撑下保持强劲，但分项显示增长对投资与库存的依赖上升，净出口拖累扩大。更具前瞻性的11月数据则偏弱：耐用品订单环比下降1.6%，为5月以来首次下滑；剔除飞机与非国防资本品的核心资本品订单下降1.5%，为2023年2月以来最大降幅；电脑及相关产品订单连续第二个月下降2.7%。<span class="ev ev-o">官方</span></p>
+  <table>
+    <caption>11月需求侧与就业指标｜<span class="ev ev-o">官方</span><span class="ev ev-d">媒体/未独立确认</span> 美国人口普查局、劳工部、谘商会</caption>
+    <tr><th>指标</th><th>11月/12月读数</th><th>预期或前值</th><th>观察</th></tr>
+    <tr><td>耐用品订单环比</td><td>-1.6%</td><td>预期-0.7%；前值+0.1%</td><td>5月以来首次下降；运输设备-4.3%</td></tr>
+    <tr><td>剔除运输的耐用品订单</td><td>-0.2%</td><td>预期+0.4%；前值+0.5%</td><td>核心订单同样弱于预期</td></tr>
+    <tr><td>核心资本品订单（飞机除外、非国防）</td><td>-1.5%</td><td>预期+0.7%；前值+1.1%</td><td>2023年2月以来最大降幅；订单同比仍约+12%</td></tr>
+    <tr><td>电脑及相关产品订单</td><td>-2.7%</td><td>连续第二个月下降</td><td>AI硬件与设备订单的边际动能放缓</td></tr>
+    <tr><td>未交货订单</td><td>环比+0.5%，达1.645万亿美元</td><td>创纪录</td><td>在手订单仍支撑短期出货，但新订单转弱限制后续加速</td></tr>
+    <tr><td>新屋销售</td><td>56.2万户，环比-11.1%</td><td>预期-7.3%</td><td>2022年9月以来最慢；高利率压制住房需求</td></tr>
+    <tr><td>初请失业金（截至12/19当周）</td><td>18.1万人</td><td>预期19万人；前值18.1万人</td><td>就业市场仍紧；四周均值18.45万人</td></tr>
+    <tr><td>12月谘商会消费者信心</td><td>92.2</td><td>环比-10.2点</td><td>低于所有经济学家预期；超过2/3受访者预计未来一年利率继续走高</td></tr>
+  </table>
+  <div class="callout data">
+    <b>归因边界：</b>三季度GDP是后视镜，11月耐用品订单、新屋销售与消费者信心是前瞻信号。订单下滑与未交货订单创纪录并存，说明企业仍在消化存量订单，但新增资本开支意愿边际减弱；电脑订单连续下降与AI设备投资高增并不矛盾，前者是月度订单流，后者是季度投资存量与在建项目。单月订单波动不足以定义AI资本开支周期反转，若12月至2027年一季度订单继续负增长，才构成更明确的放缓证据。<span class="ev ev-o">官方</span><span class="ev ev-a">分析判断</span>
+  </div>
+</section>
+
+<section id="rates">
+  <h2 class="sec-title"><span class="num">2</span>美联储与美债：10年期升破5%，加息预期进一步固化</h2>
+  <p class="sec-desc">核心PCE与4.3%的GDP终值强化“更高更久”定价，长端涨幅略大于短端</p>
+  <div class="chartbox"><p class="chart-title">美债收益率与利差周变动（基点）：12月18日至12月24日</p><svg viewBox="0 0 680 158" role="img" aria-label="美债收益率与利差周变动（基点）：12月18日至12月24日"><rect x="0" y="0" width="680" height="158" fill="#ffffff"/><line x1="150.0" y1="22" x2="150.0" y2="136" stroke="#e4e0d8" stroke-width="1"/><text x="150.0" y="151" text-anchor="middle" font-size="10" fill="#5b6058">-1</text><line x1="200.9" y1="22" x2="200.9" y2="136" stroke="#e4e0d8" stroke-width="1"/><text x="200.9" y="151" text-anchor="middle" font-size="10" fill="#5b6058">0</text><line x1="302.7" y1="22" x2="302.7" y2="136" stroke="#e4e0d8" stroke-width="1"/><text x="302.7" y="151" text-anchor="middle" font-size="10" fill="#5b6058">2</text><line x1="404.4" y1="22" x2="404.4" y2="136" stroke="#e4e0d8" stroke-width="1"/><text x="404.4" y="151" text-anchor="middle" font-size="10" fill="#5b6058">4</text><line x1="506.2" y1="22" x2="506.2" y2="136" stroke="#e4e0d8" stroke-width="1"/><text x="506.2" y="151" text-anchor="middle" font-size="10" fill="#5b6058">6</text><line x1="608.0" y1="22" x2="608.0" y2="136" stroke="#e4e0d8" stroke-width="1"/><text x="608.0" y="151" text-anchor="middle" font-size="10" fill="#5b6058">8</text><line x1="200.9" y1="22" x2="200.9" y2="136" stroke="#8d9188" stroke-width="1.2"/><text x="140" y="41" text-anchor="end" font-size="11" fill="#33393a">2年期收益率</text><rect x="200.9" y="29" width="203.6" height="15" fill="#c0392b" opacity="0.88"/><text x="411.4" y="41" text-anchor="start" font-size="10.5" fill="#c0392b">+4.0bp</text><text x="140" y="68" text-anchor="end" font-size="11" fill="#33393a">10年期收益率</text><rect x="200.9" y="56" width="254.4" height="15" fill="#c0392b" opacity="0.88"/><text x="462.3" y="68" text-anchor="start" font-size="10.5" fill="#c0392b">+5.0bp</text><text x="140" y="95" text-anchor="end" font-size="11" fill="#33393a">30年期收益率</text><rect x="200.9" y="83" width="305.3" height="15" fill="#c0392b" opacity="0.88"/><text x="513.2" y="95" text-anchor="start" font-size="10.5" fill="#c0392b">+6.0bp</text><text x="140" y="122" text-anchor="end" font-size="11" fill="#33393a">2/10年利差</text><rect x="200.9" y="110" width="76.3" height="15" fill="#c0392b" opacity="0.88"/><text x="284.2" y="122" text-anchor="start" font-size="10.5" fill="#c0392b">+1.5bp</text></svg></div>
+  <table>
+    <caption>美债收益率与周度变动｜<span class="ev ev-m">市场</span> 纽约尾盘，12月24日</caption>
+    <tr><th>期限</th><th>12月24日</th><th>周变动</th><th>观察</th></tr>
+    <tr><td>2年期</td><td>4.851%</td><td class="up">约+4bp</td><td>对政策利率预期敏感；1月加息概率约85%</td></tr>
+    <tr><td>10年期</td><td>5.028%</td><td class="up">约+5bp</td><td>升破5%关口，连升两周</td></tr>
+    <tr><td>30年期</td><td>5.432%</td><td class="up">约+6bp</td><td>长端涨幅最大；供给与期限溢价讨论升温</td></tr>
+    <tr><td>2/10年利差</td><td>约+17.7bp</td><td class="up">约+1.5bp</td><td>曲线温和走陡；由展示值相减，与来源四舍五入差异不超过0.2bp</td></tr>
+  </table>
+  <p>核心PCE同比3.4%、三季度GDP终值4.3%与耐用品订单偏弱并未改变市场对美联储的加息定价。CME FedWatch显示，2027年1月会议加息25个基点的概率约85%，维持不变约15%；到3月累计加息50个基点的概率约62.4%。10年期收益率在数据公布后升破5%，收于5.028%，2年期收于4.851%，30年期收于5.432%。短端由政策路径锚定，长端通常受通胀补偿、国债供给与期限溢价共同影响，曲线呈温和熊陡。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-f">期货隐含</span><span class="ev ev-a">分析判断</span></p>
+  <p>10年期名义收益率上行可以由实际利率、通胀补偿或期限溢价不同组合驱动。本周未取得同源TIPS盈亏平衡通胀率与期限溢价分解，无法识别三者各自的相对贡献；因此，长端上行的结构判断属于机制分析，不构成已识别的归因。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <div class="callout">
+    <b>政策含义：</b>12月FOMC已以12比0加息25个基点至4.00%–4.25%，市场当前定价的重点已从“是否再加息”转向“加息次数与终点”。12月30日公布的会议纪要（北京时间12月31日03:00）将揭示委员对核心通胀黏性、就业韧性与进一步紧缩必要性的判断。若纪要强调通胀上行风险、并暗示1月之后仍有加息空间，短端与美元将获得支撑；若纪要延续“数据依赖”、未给出连续加息指引，市场对3月累计加息的定价可能回落。<span class="ev ev-o">官方</span><span class="ev ev-f">期货隐含</span><span class="ev ev-a">分析判断</span>
+  </div>
+  <table>
+    <caption>利率市场关键定价｜<span class="ev ev-f">期货隐含</span> 12月24日</caption>
+    <tr><th>指标</th><th>读数</th><th>口径</th><th>含义</th></tr>
+    <tr><td>2027年1月加息25bp概率</td><td>约85%</td><td>CME FedWatch</td><td>市场基准情形为1月继续加息</td></tr>
+    <tr><td>2027年3月累计加息50bp概率</td><td>约62.4%</td><td>CME FedWatch</td><td>上半年至少再加息两次的定价占优</td></tr>
+    <tr><td>10年期美债</td><td>5.028%</td><td>纽约尾盘</td><td>名义利率的传统心理关口；未必对应实际利率同步上行</td></tr>
+  </table>
+  <p>年末国债供给是下周的直接检验。12月28日美国财政部将招标690亿美元2年期与700亿美元5年期国债，12月29日招标440亿美元7年期国债，三日合计1830亿美元。若在10年期5%附近仍出现稳健需求，收益率上行斜率可能放缓；若尾部利差走阔、间接投标占比下降，则长端利率与美元可能同步走强。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="fx">
+  <h2 class="sec-title"><span class="num">3</span>美元与外汇：八周连涨终止，人民币阶段性走强</h2>
+  <p class="sec-desc">美债收益率上行而美元回落，市场将年末再平衡与风险偏好改善列为主要解释</p>
+  <table>
+    <caption>美元与主要货币｜<span class="ev ev-m">市场</span> 12月24日纽约尾盘（人民币在岸为12月25日）</caption>
+    <tr><th>指标</th><th>收盘</th><th>周变动</th><th>周内区间/观察</th></tr>
+    <tr><td>ICE美元指数</td><td>106.11</td><td class="down">约-0.17%</td><td>区间106.475–105.973；终结八周连涨</td></tr>
+    <tr><td>美元/日元</td><td>161.87</td><td>约+0.05%</td><td>周内高162.04；日本央行加息后日元仍弱</td></tr>
+    <tr><td>美元/离岸人民币</td><td>6.6799</td><td class="down">约-0.48%</td><td>人民币升值；12月24日盘中一度破6.68</td></tr>
+    <tr><td>美元/在岸人民币</td><td>6.6808</td><td class="down">约-0.34%</td><td>人民币升值；12月25日中间价6.7004</td></tr>
+  </table>
+  <p>美元指数本周回落0.17%至106.11，结束此前连续八周的上涨。10年期美债收益率同期升破5%，美债相对欧元区、日本的利差并未收窄，美元却未延续强势，说明利差并非本周唯一定价变量。市场归因主要集中在三方面：年末机构头寸再平衡与获利了结、圣诞前后流动性变薄导致美元多头平仓、以及中美经贸安排延长带来的风险偏好改善。上述因素只能解释短期背离，尚不足以确认美元进入下行趋势。<span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></p>
+  <p>日元的弱势更为直接。日本央行12月18日加息25个基点至1.5%，12月21日生效，但美元兑日元仍在161.87附近，周内一度触及162.04。美日政策利率区间仍相差250–275个基点，套息交易需求与日本央行“无预设节奏”的表态共同压制日元。植田和男12月24日讲话未给出下次加息时点，进一步降低了市场对日元短期快速升值的押注。日元若持续弱于162，日本央行在正常化与金融条件之间将面临更明显的取舍。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>人民币在美元回落的窗口内走强。离岸人民币由12月18日的6.7118升至6.6799，人民币升值约0.48%；在岸由6.7033升至6.6808，升值约0.34%；12月25日中间价报6.7004，较前一交易日调升36个基点。中美吉隆坡经贸安排由2027年1月10日延长至7月10日，降低了关税摩擦升级的尾部风险；年末结汇需求与美元多头平仓亦提供支撑。人民币短期偏强的持续性仍取决于美元是否重新走强、芯片管制落地后的风险溢价与国内增长预期，6.70附近是观察中间价与即期联动的重要位置。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="us">
+  <h2 class="sec-title"><span class="num">4</span>美股：指数上涨与半导体下跌并存，风险偏好呈K形</h2>
+  <p class="sec-desc">标普与道指受益于通信、能源和金融轮动，AI硬件在出口管制立法、评级调整与估值消化等多重因素下承压</p>
+  <div class="chartbox"><p class="chart-title">主要权益指数周涨跌幅（%）：A股至12月25日，美股与港股至12月24日</p><svg viewBox="0 0 680 320" role="img" aria-label="主要权益指数周涨跌幅（%）：A股至12月25日，美股与港股至12月24日"><rect x="0" y="0" width="680" height="320" fill="#ffffff"/><line x1="150.0" y1="22" x2="150.0" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="150.0" y="313" text-anchor="middle" font-size="10" fill="#5b6058">-10</text><line x1="207.2" y1="22" x2="207.2" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="207.2" y="313" text-anchor="middle" font-size="10" fill="#5b6058">-8</text><line x1="264.5" y1="22" x2="264.5" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="264.5" y="313" text-anchor="middle" font-size="10" fill="#5b6058">-6</text><line x1="321.8" y1="22" x2="321.8" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="321.8" y="313" text-anchor="middle" font-size="10" fill="#5b6058">-4</text><line x1="379.0" y1="22" x2="379.0" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="379.0" y="313" text-anchor="middle" font-size="10" fill="#5b6058">-2</text><line x1="436.2" y1="22" x2="436.2" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="436.2" y="313" text-anchor="middle" font-size="10" fill="#5b6058">0</text><line x1="493.5" y1="22" x2="493.5" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="493.5" y="313" text-anchor="middle" font-size="10" fill="#5b6058">2</text><line x1="550.8" y1="22" x2="550.8" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="550.8" y="313" text-anchor="middle" font-size="10" fill="#5b6058">4</text><line x1="608.0" y1="22" x2="608.0" y2="298" stroke="#e4e0d8" stroke-width="1"/><text x="608.0" y="313" text-anchor="middle" font-size="10" fill="#5b6058">6</text><line x1="436.2" y1="22" x2="436.2" y2="298" stroke="#8d9188" stroke-width="1.2"/><text x="140" y="41" text-anchor="end" font-size="11" fill="#33393a">道琼斯</text><rect x="436.2" y="29" width="55.8" height="15" fill="#c0392b" opacity="0.88"/><text x="499.1" y="41" text-anchor="start" font-size="10.5" fill="#c0392b">+1.95%</text><text x="140" y="68" text-anchor="end" font-size="11" fill="#33393a">标普500</text><rect x="436.2" y="56" width="51.0" height="15" fill="#c0392b" opacity="0.88"/><text x="494.2" y="68" text-anchor="start" font-size="10.5" fill="#c0392b">+1.78%</text><text x="140" y="95" text-anchor="end" font-size="11" fill="#33393a">纳斯达克</text><rect x="436.2" y="83" width="34.3" height="15" fill="#c0392b" opacity="0.88"/><text x="477.6" y="95" text-anchor="start" font-size="10.5" fill="#c0392b">+1.20%</text><text x="140" y="122" text-anchor="end" font-size="11" fill="#33393a">恒生指数</text><rect x="436.2" y="110" width="89.9" height="15" fill="#c0392b" opacity="0.88"/><text x="533.1" y="122" text-anchor="start" font-size="10.5" fill="#c0392b">+3.14%</text><text x="140" y="149" text-anchor="end" font-size="11" fill="#33393a">恒生科技</text><rect x="436.2" y="137" width="55.5" height="15" fill="#c0392b" opacity="0.88"/><text x="498.8" y="149" text-anchor="start" font-size="10.5" fill="#c0392b">+1.94%</text><text x="140" y="176" text-anchor="end" font-size="11" fill="#33393a">上证指数</text><rect x="387.3" y="164" width="48.9" height="15" fill="#2e7d5b" opacity="0.88"/><text x="380.3" y="176" text-anchor="end" font-size="10.5" fill="#2e7d5b">-1.71%</text><text x="140" y="203" text-anchor="end" font-size="11" fill="#33393a">深证成指</text><rect x="326.0" y="191" width="110.2" height="15" fill="#2e7d5b" opacity="0.88"/><text x="319.0" y="203" text-anchor="end" font-size="10.5" fill="#2e7d5b">-3.85%</text><text x="140" y="230" text-anchor="end" font-size="11" fill="#33393a">创业板指</text><rect x="253.9" y="218" width="182.3" height="15" fill="#2e7d5b" opacity="0.88"/><text x="246.9" y="230" text-anchor="end" font-size="10.5" fill="#2e7d5b">-6.37%</text><text x="140" y="257" text-anchor="end" font-size="11" fill="#33393a">科创50</text><rect x="203.5" y="245" width="232.7" height="15" fill="#2e7d5b" opacity="0.88"/><text x="196.5" y="257" text-anchor="end" font-size="10.5" fill="#2e7d5b">-8.13%</text><text x="140" y="284" text-anchor="end" font-size="11" fill="#33393a">费城半导体</text><rect x="309.4" y="272" width="126.8" height="15" fill="#2e7d5b" opacity="0.88"/><text x="302.4" y="284" text-anchor="end" font-size="10.5" fill="#2e7d5b">-4.43%</text></svg></div>
+  <table>
+    <caption>美股主要指数与波动率｜<span class="ev ev-m">市场</span> 12月24日收盘</caption>
+    <tr><th>指数</th><th>收盘</th><th>周涨跌</th><th>观察</th></tr>
+    <tr><td>道琼斯工业</td><td>50,539.15</td><td class="up">+1.95%</td><td>周涨964.52点；连续第二周上涨</td></tr>
+    <tr><td>标普500</td><td>7,430.93</td><td class="up">+1.78%</td><td>收复50日与200日均线；距历史收盘高点不足5%</td></tr>
+    <tr><td>纳斯达克综合</td><td>25,187.15</td><td class="up">+1.20%</td><td>连续第二周上涨；科技板块内部显著分化</td></tr>
+    <tr><td>罗素2000</td><td>2,701.40</td><td class="up">+0.53%</td><td>小盘股温和跟涨</td></tr>
+    <tr><td>费城半导体指数</td><td>9,743.25</td><td class="down">-4.43%</td><td>30只成分股仅4只上涨；12月22日单日-4.57%</td></tr>
+    <tr><td>VIX</td><td>14.82</td><td class="down">-14.78%</td><td>12月24日收跌5.48%；处于年内低位</td></tr>
+  </table>
+  <p>美股三大指数连续第二周上涨，但上涨的行业基础与12月17日至18日的AI驱动的V形反转不同。标普500行业基金代理显示，本周通信服务涨3.53%、能源涨3.35%、工业涨2.22%、金融涨2.15%，科技板块下跌0.42%，必需消费下跌0.15%。指数层面的风险偏好改善与中美经贸安排延期、年末“圣诞窗口”及资金向周期、防御板块再平衡相一致；AI硬件则面临出口管制立法、评级调整与估值消化的叠加压力。上述因素在时点上重合，周度价格无法识别单一因素的贡献。<span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></p>
+  <table>
+    <caption>标普500行业基金（SPDR）周度表现｜<span class="ev ev-m">市场</span> WiseView/TheStreet，12月24日</caption>
+    <tr><th>行业</th><th>周涨跌</th><th>行业</th><th>周涨跌</th></tr>
+    <tr><td>通信服务</td><td class="up">+3.53%</td><td>科技</td><td class="down">-0.42%</td></tr>
+    <tr><td>能源</td><td class="up">+3.35%</td><td>必需消费</td><td class="down">-0.15%</td></tr>
+    <tr><td>工业</td><td class="up">+2.22%</td><td>其他八个板块</td><td class="up">收涨</td></tr>
+    <tr><td>金融</td><td class="up">+2.15%</td><td>标普500</td><td class="up">+1.78%</td></tr>
+  </table>
+  <p>芯片板块的下跌集中在12月22日与12月24日。12月21日美国国会通过《2026年出口管制现代化法案》，法案打包先进AI芯片、云端算力、半导体设备及存量设备维保服务等限制，并要求盟友在150天内对齐管制；特朗普12月24日表示将签署法案，中方表示坚决反对并将反制。12月22日英伟达跌4.60%、AMD跌5.80%、费城半导体指数跌4.57%，同期标普将英伟达长期发行人信用评级由AA下调至AA-、展望负面；将芯片板块下跌全部归因于单一法案并不充分，评级调整、仓位与年末流动性均可能放大波动。此后英伟达在12月23日反弹4.36%，全周仍涨0.43%；美光全周跌5.73%、AMD跌6.19%，存储与逻辑芯片的分化说明调整并非全板块同步。<span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <div class="callout data">
+    <b>成交与解读边界：</b>12月24日美股成交104.2亿股，明显低于过去20个交易日约186亿股的日均水平；圣诞前交易时段缩短，价格信号的代表性下降。VIX降至14.82，既反映风险偏好回暖，也受 holiday liquidity 与年末保护需求减弱影响，不能单独解读为波动风险已经消失。标普500与纳指的上涨由行业轮动贡献，费城半导体指数下跌4.43%，两者并存更接近“指数风险偏好改善、AI硬件估值收缩”的K形结构。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span>
+  </div>
+</section>
+
+<section id="japan">
+  <h2 class="sec-title"><span class="num">5</span>日本：东京核心通胀重回3%，AI进入加息反应函数</h2>
+  <p class="sec-desc">能源补贴到期与日元偏弱推高物价，植田和男将AI列为判断加息时机的重要变量</p>
+  <table>
+    <caption>东京12月CPI与日本11月就业｜<span class="ev ev-o">官方</span> 日本总务省、厚生劳动省12月25日发布</caption>
+    <tr><th>指标</th><th>12月/11月读数</th><th>前值/预期</th><th>结构</th></tr>
+    <tr><td>东京综合CPI同比</td><td>+3.1%</td><td>前值+2.8%</td><td>2025年=100，中旬速报值</td></tr>
+    <tr><td>东京核心CPI（剔除生鲜）</td><td>+3.1%</td><td>前值+2.9%；预期+3.2%</td><td>2025年6月以来首次回到3%上方</td></tr>
+    <tr><td>核心核心CPI（剔除生鲜与能源）</td><td>+2.6%</td><td>前值+2.5%</td><td>连续第四个月高于2%目标</td></tr>
+    <tr><td>能源</td><td>+12.9%</td><td>电费+11.6%、燃气+18.5%、煤油+17.5%</td><td>公用事业补贴到期与日元偏弱传导</td></tr>
+    <tr><td>服务价格</td><td>+2.2%</td><td>—</td><td>服务通胀低于能源与商品，内需价格压力温和</td></tr>
+    <tr><td>大米价格</td><td>-33.5%</td><td>降幅较11月扩大0.3pct</td><td>库存积压；食品内部结构分化</td></tr>
+    <tr><td>失业率（11月）</td><td>2.5%</td><td>前值2.4%</td><td>时隔两个月上升；完全失业人数177万</td></tr>
+    <tr><td>有效求人倍率（11月）</td><td>1.20倍</td><td>前值1.19倍</td><td>每100名求职者对应120个岗位；就业仍偏紧</td></tr>
+  </table>
+  <p>东京核心CPI同比3.1%，为2025年6月以来首次回到3%上方，能源分项同比12.9%是主要推动力。核心核心CPI同比2.6%，服务价格同比2.2%，显示价格压力主要集中在能源与食品，服务端的需求拉动仍温和。日本央行12月18日已加息至1.5%，12月21日生效；在能源补贴到期、日元偏弱与工资谈判临近的背景下，通胀读数支持央行维持正常化方向，但尚不足以证明需要加快加息。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>植田和男12月24日在经团联讲话中把AI列为判断加息时机与步伐的重要检查点。其逻辑分为两层：短期看，AI相关需求推升存储芯片、铜等投入品价格，叠加日元贬值，企业间价格与电脑、平板等耐用消费品价格上行，对通胀构成上行压力；长期看，AI若提升生产率、扩大供给，可能压低通胀。植田同时强调自然利率估算存在不确定性，若AI提高自然利率，现有政策利率的抑制效果会弱于表面。讲话未给出下一次加息时点，市场对3月加息的预期未能进一步前移。<span class="ev ev-o">官方</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></p>
+  <div class="callout">
+    <b>汇率约束：</b>日本央行加息后日元仍弱，美元兑日元在162附近，美日利差仍宽。日元贬值会通过进口成本推高通胀，但也会加重家庭实际购买力压力；若日元继续走弱，日本央行面临“继续加息以稳定物价”与“金融条件收紧抑制内需”的平衡。1月展望报告与春季工资谈判是下一阶段的验证点，日元汇率本身也是政策反应函数的一部分。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span>
+  </div>
+</section>
+
+<section id="china-policy">
+  <h2 class="sec-title"><span class="num">6</span>中国政策：LPR连续19个月不变，财政与货币协同稳预期</h2>
+  <p class="sec-desc">政策重心从增量宽松转向落地与协同，资本市场稳市机制获得更明确的部门协调</p>
+  <table>
+    <caption>本周中国政策事件｜<span class="ev ev-o">官方</span> 官方公告与会议通稿</caption>
+    <tr><th>日期</th><th>事件</th><th>核心表述</th><th>政策含义</th></tr>
+    <tr><td>12月21日</td><td>12月LPR报价</td><td>1年期3.0%、5年期以上3.5%，均维持不变；连续19个月不变</td><td>政策利率未动、银行净息差偏低，报价行下调加点动力不足</td></tr>
+    <tr><td>12月24–25日</td><td>全国财政工作会议</td><td>2027年财政政策更加积极有效；扩大支出规模；合理分配新增地方政府债务限额；加大转移支付</td><td>财政扩张延续，重点在支出强度、地方财力与项目落地</td></tr>
+    <tr><td>12月25日</td><td>央行货币政策委员会四季度例会</td><td>继续实施适度宽松的货币政策；综合运用政策利率、存准率、公开市场操作；保持流动性充裕；关注债市非理性交易</td><td>货币环境维持支持性；长端利率过快下行可能面临审慎关注</td></tr>
+    <tr><td>12月25日</td><td>证监会与央行、国资委、金融监管总局交流</td><td>谋划更多增量政策；优化中央汇金类“平准基金”功能；发挥“国家队”稳市作用；完善保险、年金入市政策</td><td>资本市场稳市机制从单一部门转向跨部门协同</td></tr>
+    <tr><td>12月24日</td><td>中美经贸安排延期</td><td>商务部：相关安排由2027年1月10日延长至7月10日</td><td>关税摩擦尾部风险下降，但芯片管制仍构成独立压力</td></tr>
+    <tr><td>12月25日</td><td>商务部就芯片法案答记者问</td><td>坚决反对，必将坚决反制</td><td>中美经贸稳定与科技管制并行，风险溢价呈行业分层</td></tr>
+    <tr><td>12月25日</td><td>1–11月实际使用外资</td><td>6616.3亿元，同比-4.6%；高技术产业实际使用外资+26.5%</td><td>外资总量偏弱、结构向高技术集中</td></tr>
+  </table>
+  <p>12月LPR连续第19个月保持不变，1年期与5年期以上分别为3.0%和3.5%。政策利率自年初以来保持稳定，银行净息差处于历史低位，报价行主动下调加点的空间有限；LPR不变符合“稳息差、稳汇率、稳预期”的短期约束。年末政策信号更多来自财政与资本市场：财政工作会议明确2027年扩大支出规模、合理分配新增地方债务限额；央行四季度例会延续适度宽松并强调流动性充裕；证监会与央行、国资委、金融监管总局的沟通将稳市机制提升至跨部门协同层面。<span class="ev ev-o">官方</span><span class="ev ev-a">分析判断</span></p>
+  <p>政策组合对市场的影响是“托底而非强刺激”。财政扩张与稳市机制有助于压低尾部风险、稳定流动性与风险偏好，但LPR未下调、信贷与内需数据尚未出现明确加速，政策尚不足以单独驱动盈利预期上修。四季度例会同时提出从宏观审慎角度关注债市非理性交易，指向长端利率在1.5%附近过快下行后的政策约束；这意味着债市短期赔率下降，权益市场的估值修复仍需要盈利或风险溢价的进一步改善。<span class="ev ev-o">官方</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="cnasset">
+  <h2 class="sec-title"><span class="num">7</span>中国资产：成长估值出清，红利与港股占优</h2>
+  <p class="sec-desc">A股缩量下跌、风格分化显著；港股独立反弹但南向资金未配合</p>
+  <div class="chartbox"><p class="chart-title">A股申万二级行业周涨跌幅（%）：12月21日至12月25日</p><svg viewBox="0 0 680 239" role="img" aria-label="A股申万二级行业周涨跌幅（%）：12月21日至12月25日"><rect x="0" y="0" width="680" height="239" fill="#ffffff"/><line x1="150.0" y1="22" x2="150.0" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="150.0" y="232" text-anchor="middle" font-size="10" fill="#5b6058">-18</text><line x1="229.7" y1="22" x2="229.7" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="229.7" y="232" text-anchor="middle" font-size="10" fill="#5b6058">-14</text><line x1="309.3" y1="22" x2="309.3" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="309.3" y="232" text-anchor="middle" font-size="10" fill="#5b6058">-10</text><line x1="389.0" y1="22" x2="389.0" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="389.0" y="232" text-anchor="middle" font-size="10" fill="#5b6058">-6</text><line x1="468.6" y1="22" x2="468.6" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="468.6" y="232" text-anchor="middle" font-size="10" fill="#5b6058">-2</text><line x1="508.4" y1="22" x2="508.4" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="508.4" y="232" text-anchor="middle" font-size="10" fill="#5b6058">0</text><line x1="548.3" y1="22" x2="548.3" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="548.3" y="232" text-anchor="middle" font-size="10" fill="#5b6058">2</text><line x1="588.1" y1="22" x2="588.1" y2="217" stroke="#e4e0d8" stroke-width="1"/><text x="588.1" y="232" text-anchor="middle" font-size="10" fill="#5b6058">4</text><line x1="508.4" y1="22" x2="508.4" y2="217" stroke="#8d9188" stroke-width="1.2"/><text x="140" y="41" text-anchor="end" font-size="11" fill="#33393a">软件开发</text><rect x="508.4" y="29" width="64.7" height="15" fill="#c0392b" opacity="0.88"/><text x="580.2" y="41" text-anchor="start" font-size="10.5" fill="#c0392b">+3.25%</text><text x="140" y="68" text-anchor="end" font-size="11" fill="#33393a">股份制银行</text><rect x="508.4" y="56" width="59.9" height="15" fill="#c0392b" opacity="0.88"/><text x="575.4" y="68" text-anchor="start" font-size="10.5" fill="#c0392b">+3.01%</text><text x="140" y="95" text-anchor="end" font-size="11" fill="#33393a">国有大型银行</text><rect x="508.4" y="83" width="57.0" height="15" fill="#c0392b" opacity="0.88"/><text x="572.4" y="95" text-anchor="start" font-size="10.5" fill="#c0392b">+2.86%</text><text x="140" y="122" text-anchor="end" font-size="11" fill="#33393a">航运港口</text><rect x="508.4" y="110" width="53.2" height="15" fill="#c0392b" opacity="0.88"/><text x="568.6" y="122" text-anchor="start" font-size="10.5" fill="#c0392b">+2.67%</text><text x="140" y="149" text-anchor="end" font-size="11" fill="#33393a">半导体</text><rect x="310.5" y="137" width="197.9" height="15" fill="#2e7d5b" opacity="0.88"/><text x="303.5" y="149" text-anchor="end" font-size="10.5" fill="#2e7d5b">-9.94%</text><text x="140" y="176" text-anchor="end" font-size="11" fill="#33393a">通信设备</text><rect x="214.7" y="164" width="293.7" height="15" fill="#2e7d5b" opacity="0.88"/><text x="207.7" y="176" text-anchor="end" font-size="10.5" fill="#2e7d5b">-14.75%</text><text x="140" y="203" text-anchor="end" font-size="11" fill="#33393a">元件</text><rect x="213.9" y="191" width="294.5" height="15" fill="#2e7d5b" opacity="0.88"/><text x="206.9" y="203" text-anchor="end" font-size="10.5" fill="#2e7d5b">-14.79%</text></svg></div>
+  <table>
+    <caption>A股与港股主要指数｜<span class="ev ev-m">市场</span> A股12月25日、港股12月24日收盘</caption>
+    <tr><th>指数</th><th>收盘</th><th>周涨跌</th><th>观察</th></tr>
+    <tr><td>上证指数</td><td>3,557.74</td><td class="down">-1.71%</td><td>失守3,600点；权重与红利相对抗跌</td></tr>
+    <tr><td>深证成指</td><td>10,310.05</td><td class="down">-3.85%</td><td>成长权重拖累</td></tr>
+    <tr><td>创业板指</td><td>2,189.33</td><td class="down">-6.37%</td><td>AI算力硬件与成长赛道集中调整</td></tr>
+    <tr><td>科创50</td><td>1,234.62</td><td class="down">-8.13%</td><td>半导体权重高，跌幅最大</td></tr>
+    <tr><td>沪深300</td><td>3,902.84</td><td class="down">-2.20%</td><td>大盘蓝筹跌幅小于中小成长</td></tr>
+    <tr><td>恒生指数</td><td>22,697.41</td><td class="up">+3.14%</td><td>港股因圣诞假期仅四个交易日；结束三周连跌</td></tr>
+    <tr><td>恒生科技</td><td>3,621.78</td><td class="up">+1.94%</td><td>物理AI、机器人概念活跃</td></tr>
+    <tr><td>恒生国企指数</td><td>7,748.94</td><td class="up">+3.11%</td><td>内银与高股息贡献</td></tr>
+  </table>
+  <table>
+    <caption>A股行业与风格｜<span class="ev ev-m">市场</span> 申万二级，12月21–25日</caption>
+    <tr><th>领涨行业</th><th>周涨跌</th><th>领跌行业</th><th>周涨跌</th></tr>
+    <tr><td>软件开发</td><td class="up">+3.25%</td><td>元件</td><td class="down">-14.79%</td></tr>
+    <tr><td>股份制银行</td><td class="up">+3.01%</td><td>通信设备</td><td class="down">-14.75%</td></tr>
+    <tr><td>国有大型银行</td><td class="up">+2.86%</td><td>教育</td><td class="down">-11.70%</td></tr>
+    <tr><td>航运港口</td><td class="up">+2.67%</td><td>玻璃玻纤</td><td class="down">-10.94%</td></tr>
+    <tr><td>工程机械</td><td class="up">+2.22%</td><td>半导体</td><td class="down">-9.94%</td></tr>
+    <tr><td>保险</td><td class="up">+2.19%</td><td>贵金属</td><td class="down">-6.25%</td></tr>
+  </table>
+  <p>A股全周呈“权重护盘、成长杀估值”结构。上证指数跌1.71%、沪深300跌2.20%，创业板指跌6.37%、科创50跌8.13%；申万二级中，元件、通信设备、半导体分别跌14.79%、14.75%、9.94%，软件开发、股份制银行、国有大行、航运港口逆势上涨。全周沪深成交6.57万亿元、日均1.3144万亿元，较上周减少831亿元，为2026年完整周最低；上涨1091只、下跌4452只，赚钱效应集中而非全面。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>资金面呈现“两融净卖出、主力结构切换”的分化。截至12月24日融资余额2.0452万亿元，较12月21日的2.0653万亿元下降约201亿元；证券时报统计全周两融净卖出逾129亿元，口径差异来自统计时点与科目。主力资金全周净流入计算机逾203亿元、机械设备逾146亿元、汽车逾140亿元、银行与电力设备各逾70亿元；电子净流出逾238亿元、通信净流出逾120亿元。资金从AI硬件向软件、机器人、汽车与红利转移，是估值与政策预期共同作用下的再配置，而非整体风险偏好的单边收缩。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>港股在四个交易日内表现强于A股，恒指涨3.14%、恒生科技涨1.94%，主要受中美经贸安排延期、全球风险偏好回暖与机器人、物理AI主题带动。但南向资金全周净卖出13.16亿港元（沪市港股通净买入20.09亿、深市净卖出33.26亿），说明港股反弹并非由南向增量资金主导；外资与本地资金的边际改善、以及年末空头回补的贡献可能更大。恒指短线已接近22,800点附近的前高区域，后续需要南向资金转向净买入与盈利预期稳定配合。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>人民币与债券市场维持“汇率偏强、资金面均衡、长端震荡”的组合。12月25日10年期中国国债收益率收于1.55%，较12月18日上行约4.7bp；银行间DR001为1.2335%、DR007为1.2935%，7天期因跨年需求上行3.6bp。央行全周通过隔夜逆回购投放8365亿元、到期10650亿元，净回笼2285亿元；MLF投放2000亿元、到期4000亿元，12月中期流动性净投放为0。短端资金利率仍贴近政策利率，跨年流动性已通过买断式逆回购与14天期工具前置安排，资金面并未出现系统性收紧。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="europe">
+  <h2 class="sec-title"><span class="num">8</span>欧洲：加息落地进入观察期，产业政策摩擦上升</h2>
+  <p class="sec-desc">欧洲央行12月加息12月23日生效，官员释放暂停信号；欧美在芯片管制上出现公开分歧</p>
+  <table>
+    <caption>欧洲央行政策与欧洲市场｜<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span></caption>
+    <tr><th>项目</th><th>读数/事件</th><th>时间</th><th>解读</th></tr>
+    <tr><td>欧央行存款机制利率</td><td>2.75%</td><td>12月23日生效</td><td>12月17日加息25bp，年内第三次</td></tr>
+    <tr><td>主要再融资利率</td><td>2.90%</td><td>12月23日生效</td><td>边际借贷利率3.15%</td></tr>
+    <tr><td>官员表态</td><td>史托纳拉斯：下次会议极可能暂停加息</td><td>12月24日</td><td>媒体报道，尚未形成决议；欧央行仍强调逐次会议决定</td></tr>
+    <tr><td>STOXX 600</td><td>658.46，周+2.29%</td><td>12月24日</td><td>全球风险偏好回暖、贸易安排延期带动</td></tr>
+    <tr><td>德国DAX</td><td>26,305.62</td><td>12月24日</td><td>当日+1.41%；圣诞前成交偏薄</td></tr>
+    <tr><td>芯片法案反应</td><td>欧盟委员会表示遗憾；荷兰、ASML与日本产业界表达担忧</td><td>12月22–24日</td><td>美国要求盟友对齐半导体设备管制，压缩欧洲设备企业的对华业务空间</td></tr>
+  </table>
+  <p>欧洲央行12月加息已生效，政策进入观察期。欧元区通胀预测仍高于目标、能源冲击的传导尚未完全消退，但增长动能偏弱、失业率处于低位，进一步紧缩的门槛较高。官员关于“下次会议可能暂停”的表态尚未成为正式指引，欧元短线更多受美元与利差交易驱动。欧洲股市本周随全球风险偏好回暖，STOXX 600涨2.29%，但芯片出口管制引发的欧美产业政策摩擦，是欧洲半导体设备与汽车产业链的独立风险。<span class="ev ev-o">官方</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="commodity">
+  <h2 class="sec-title"><span class="num">9</span>大宗商品：金弱、油震、铜强，供给溢价与利率压制并行</h2>
+  <p class="sec-desc">黄金受名义利率与加息预期压制，原油随中东风险先扬后抑，铜受矿山供给扰动支撑</p>
+  <div class="chartbox"><p class="chart-title">大宗商品周涨跌幅（%）：不同品种与合约口径分列</p><svg viewBox="0 0 680 185" role="img" aria-label="大宗商品周涨跌幅（%）：不同品种与合约口径分列"><rect x="0" y="0" width="680" height="185" fill="#ffffff"/><line x1="150.0" y1="22" x2="150.0" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="150.0" y="178" text-anchor="middle" font-size="10" fill="#5b6058">-1.4</text><line x1="203.9" y1="22" x2="203.9" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="203.9" y="178" text-anchor="middle" font-size="10" fill="#5b6058">-1.0</text><line x1="271.2" y1="22" x2="271.2" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="271.2" y="178" text-anchor="middle" font-size="10" fill="#5b6058">-0.5</text><line x1="338.6" y1="22" x2="338.6" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="338.6" y="178" text-anchor="middle" font-size="10" fill="#5b6058">0</text><line x1="405.9" y1="22" x2="405.9" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="405.9" y="178" text-anchor="middle" font-size="10" fill="#5b6058">0.5</text><line x1="473.3" y1="22" x2="473.3" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="473.3" y="178" text-anchor="middle" font-size="10" fill="#5b6058">1.0</text><line x1="540.6" y1="22" x2="540.6" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="540.6" y="178" text-anchor="middle" font-size="10" fill="#5b6058">1.5</text><line x1="608.0" y1="22" x2="608.0" y2="163" stroke="#e4e0d8" stroke-width="1"/><text x="608.0" y="178" text-anchor="middle" font-size="10" fill="#5b6058">2.0</text><line x1="338.6" y1="22" x2="338.6" y2="163" stroke="#8d9188" stroke-width="1.2"/><text x="140" y="41" text-anchor="end" font-size="11" fill="#33393a">布伦特2月</text><rect x="338.6" y="29" width="121.2" height="15" fill="#c0392b" opacity="0.88"/><text x="466.8" y="41" text-anchor="start" font-size="10.5" fill="#c0392b">+0.90%</text><text x="140" y="68" text-anchor="end" font-size="11" fill="#33393a">WTI 2月</text><rect x="284.7" y="56" width="53.9" height="15" fill="#2e7d5b" opacity="0.88"/><text x="277.7" y="68" text-anchor="end" font-size="10.5" fill="#2e7d5b">-0.40%</text><text x="140" y="95" text-anchor="end" font-size="11" fill="#33393a">现货黄金</text><rect x="257.8" y="83" width="80.8" height="15" fill="#2e7d5b" opacity="0.88"/><text x="250.8" y="95" text-anchor="end" font-size="10.5" fill="#2e7d5b">-0.60%</text><text x="140" y="122" text-anchor="end" font-size="11" fill="#33393a">现货白银</text><rect x="295.5" y="110" width="43.1" height="15" fill="#2e7d5b" opacity="0.88"/><text x="288.5" y="122" text-anchor="end" font-size="10.5" fill="#2e7d5b">-0.32%</text><text x="140" y="149" text-anchor="end" font-size="11" fill="#33393a">COMEX铜12月</text><rect x="338.6" y="137" width="180.5" height="15" fill="#c0392b" opacity="0.88"/><text x="526.1" y="149" text-anchor="start" font-size="10.5" fill="#c0392b">+1.34%</text></svg></div>
+  <table>
+    <caption>主要大宗商品周度表现｜<span class="ev ev-m">市场</span> 12月24日收盘，周度基准12月18日</caption>
+    <tr><th>品种/合约</th><th>收盘</th><th>周涨跌</th><th>周内特征</th><th>主要驱动</th></tr>
+    <tr><td>布伦特2月</td><td>90.80美元/桶</td><td class="up">+0.9%</td><td>12月22日一度93.90；随后回吐</td><td>霍尔木兹与伊朗风险溢价，后受特朗普“暂无立即动武计划”缓和</td></tr>
+    <tr><td>WTI 2月</td><td>80.93美元/桶</td><td class="down">-0.4%</td><td>12月22日一度84.34；周内换月</td><td>与布伦特同步，但美国库存与内需预期压制</td></tr>
+    <tr><td>现货黄金</td><td>3,636.76美元/盎司</td><td class="down">-0.6%</td><td>12月22日低3,567.83；三连跌</td><td>10年期美债破5%、加息预期升温；12月24日美元走弱仅带来小幅反弹</td></tr>
+    <tr><td>现货白银</td><td>42.744美元/盎司</td><td class="down">-0.32%</td><td>周内低40.70附近</td><td>黄金 Beta 与工业属性共同作用；跌幅小于黄金</td></tr>
+    <tr><td>COMEX铜12月</td><td>5.455美元/磅</td><td class="up">+1.34%</td><td>12月24日+0.81%</td><td>智利Los Bronces铜矿停产延长；强美元与高利率限制上行空间</td></tr>
+    <tr><td>LME铜3个月</td><td>12,004.50美元/吨</td><td class="up">+0.44%</td><td>12月24日+0.36%</td><td>同受矿端扰动支撑；周涨幅小于COMEX</td></tr>
+    <tr><td>LME铝3个月</td><td>2,582.50美元/吨</td><td class="down">-5.78%</td><td>四连跌，2025年9月以来最低</td><td>LME月内四次下调铝现货升水上限与延期交割费率；LME库存升至22.39万吨、国内铝锭社库升至42.9万吨</td></tr>
+  </table>
+  <p class="src">LME金属取3个月电子盘收盘，周涨跌按12月18日基准同源回算：铜11,952.0→12,004.50（+0.44%），铝2,741.0→2,582.50（-5.78%）。LME官方场内收盘12月23日铝2,622.50、铜11,899.50；长江有色网按2,737.0计铝周跌5.63%，基准差异不改变方向。<span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span></p>
+  <p>黄金连续第三周下跌，周内一度跌至3,567.83美元。机制上，10年期美债收益率升至5%以上、市场对2027年1月加息的定价约85%，会提高持有无息资产的机会成本；但本周未取得实际利率与通胀补偿分解，不能将金价下跌全部归因于实际利率上行。12月24日美元回落0.17%带来小幅反弹，不足以扭转周线。白银周跌0.32%，跌幅小于黄金，工业需求与贵金属属性使其对风险偏好的敏感度更高。<span class="ev ev-m">市场</span><span class="ev ev-f">期货隐含</span><span class="ev ev-a">分析判断</span><span class="ev ev-d">媒体/未独立确认</span></p>
+  <p>原油走势由地缘风险主导。12月22日也门胡塞武装称袭击沙特目标、伊朗称霍尔木兹海峡附近多艘油轮受损，布伦特盘中一度涨至93.90美元、WTI至84.34美元；随后特朗普表示目前没有立即对伊朗采取新军事行动的计划，油价回吐大部分涨幅。全周布伦特仍涨0.9%，WTI跌0.4%，两者均录得约两个月最佳两周表现，说明风险溢价虽有回落但未消失。<span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>铜价本周受矿端扰动支撑，涨幅集中在COMEX。英美资源12月24日宣布，因智利矿业监管机构要求完成水管理系统整改，旗下Los Bronces铜矿自当日起继续停产15个工作日，复产时间视整改进度而定。按SMM测算，此次停产影响铜精矿约1.33万吨、阴极铜约0.18万吨，合计约1.5万金属吨；该矿2025年产量16.46万吨、日均约450吨，相对全球矿供应的量级有限，SMM因此认为本周上涨更多由供应担忧下的多头情绪驱动，实际减供幅度尚未达到盘面反映的程度。COMEX铜12月合约周涨1.34%至5.455美元/磅，LME三个月期铜周涨0.44%至12,004.50美元/吨；国内现货偏紧，上海平水铜升水升至4,000元/吨上方，SMM统计的国内主流地区铜库存较前一周减少2.42万吨至5万吨以下。强美元与5%以上的10年期美债收益率仍限制铜价上行高度。<span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></p>
+  <p>铝是本周工业金属中跌幅最大的品种。LME三个月期铝由12月18日的2,741.0美元/吨跌至12月24日的2,582.50美元/吨，周跌5.78%，为2025年9月以来最低。12月24日LME月内第四次收紧铝交易规则，将Tom/Next现货升水上限与空头延期交割费率由现货价格的0.5%下调至0.25%，挤仓溢价被制度性压缩，现货对三个月升水由前期200美元以上的高位大幅收窄，不同机构读数在22至80美元之间，取价时点与计算口径不同。同期LME铝库存由12月18日的218,350吨升至12月24日的223,825吨，的里雅斯特仓库单日流入5,975吨；国内铝锭社会库存升至42.9万吨，较前一周增加1.2万吨。近月持仓成本与交割弹性改变后，定价重心转向远期供需，市场对印尼供应增加与远期产能释放带来的过剩预期构成远月压制。<span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="crypto">
+  <h2 class="sec-title"><span class="num">10</span>加密资产：比特币周涨9%，反弹伴随高波动与安全叙事</h2>
+  <p class="sec-desc">从45,702.83美元升至49,856.13美元，周内多次大幅摆动，短线仍受风险偏好与杠杆结构主导</p>
+  <div class="chartbox"><p class="chart-title">比特币日涨跌与周度表现（%）：12月21日至12月25日</p><svg viewBox="0 0 680 212" role="img" aria-label="比特币日涨跌与周度表现（%）：12月21日至12月25日"><rect x="0" y="0" width="680" height="212" fill="#ffffff"/><line x1="150.0" y1="22" x2="150.0" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="150.0" y="205" text-anchor="middle" font-size="10" fill="#5b6058">-5</text><line x1="207.2" y1="22" x2="207.2" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="207.2" y="205" text-anchor="middle" font-size="10" fill="#5b6058">-3</text><line x1="264.5" y1="22" x2="264.5" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="264.5" y="205" text-anchor="middle" font-size="10" fill="#5b6058">-1</text><line x1="293.1" y1="22" x2="293.1" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="293.1" y="205" text-anchor="middle" font-size="10" fill="#5b6058">0</text><line x1="350.4" y1="22" x2="350.4" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="350.4" y="205" text-anchor="middle" font-size="10" fill="#5b6058">2</text><line x1="407.6" y1="22" x2="407.6" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="407.6" y="205" text-anchor="middle" font-size="10" fill="#5b6058">4</text><line x1="464.9" y1="22" x2="464.9" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="464.9" y="205" text-anchor="middle" font-size="10" fill="#5b6058">6</text><line x1="522.1" y1="22" x2="522.1" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="522.1" y="205" text-anchor="middle" font-size="10" fill="#5b6058">8</text><line x1="579.4" y1="22" x2="579.4" y2="190" stroke="#e4e0d8" stroke-width="1"/><text x="579.4" y="205" text-anchor="middle" font-size="10" fill="#5b6058">10</text><line x1="293.1" y1="22" x2="293.1" y2="190" stroke="#8d9188" stroke-width="1.2"/><text x="140" y="41" text-anchor="end" font-size="11" fill="#33393a">比特币周度</text><rect x="293.1" y="29" width="260.2" height="15" fill="#c0392b" opacity="0.88"/><text x="560.3" y="41" text-anchor="start" font-size="10.5" fill="#c0392b">+9.09%</text><text x="140" y="68" text-anchor="end" font-size="11" fill="#33393a">12月24日</text><rect x="293.1" y="56" width="133.4" height="15" fill="#c0392b" opacity="0.88"/><text x="433.5" y="68" text-anchor="start" font-size="10.5" fill="#c0392b">+4.66%</text><text x="140" y="95" text-anchor="end" font-size="11" fill="#33393a">12月25日</text><rect x="293.1" y="83" width="38.9" height="15" fill="#c0392b" opacity="0.88"/><text x="339.1" y="95" text-anchor="start" font-size="10.5" fill="#c0392b">+1.36%</text><text x="140" y="122" text-anchor="end" font-size="11" fill="#33393a">12月22日</text><rect x="293.1" y="110" width="190.9" height="15" fill="#c0392b" opacity="0.88"/><text x="491.1" y="122" text-anchor="start" font-size="10.5" fill="#c0392b">+6.67%</text><text x="140" y="149" text-anchor="end" font-size="11" fill="#33393a">12月21日</text><rect x="205.5" y="137" width="87.6" height="15" fill="#2e7d5b" opacity="0.88"/><text x="198.5" y="149" text-anchor="end" font-size="10.5" fill="#2e7d5b">-3.06%</text><text x="140" y="176" text-anchor="end" font-size="11" fill="#33393a">12月23日</text><rect x="234.4" y="164" width="58.7" height="15" fill="#2e7d5b" opacity="0.88"/><text x="227.4" y="176" text-anchor="end" font-size="10.5" fill="#2e7d5b">-2.05%</text></svg></div>
+  <table>
+    <caption>比特币价格与波动｜<span class="ev ev-m">市场</span> BTC123日收盘，12月21–25日</caption>
+    <tr><th>日期</th><th>收盘/区间</th><th>日涨跌</th><th>观察</th></tr>
+    <tr><td>12月18日</td><td>45,702.83美元</td><td>—</td><td>周度基准</td></tr>
+    <tr><td>12月21日</td><td>44,984.32美元</td><td class="down">-3.06%</td><td>周内低44,472.09美元</td></tr>
+    <tr><td>12月22日</td><td>47,983.52美元</td><td class="up">+6.67%</td><td>风险偏好回暖、空头回补</td></tr>
+    <tr><td>12月23日</td><td>46,998.79美元</td><td class="down">-2.05%</td><td>波动延续，未能站稳48,000</td></tr>
+    <tr><td>12月24日</td><td>49,187.50美元</td><td class="up">+4.66%</td><td>一度逼近50,000美元</td></tr>
+    <tr><td>12月25日</td><td>49,856.13美元</td><td class="up">+1.36%</td><td>周内高50,651.16美元；周涨9.09%</td></tr>
+  </table>
+  <p>比特币从12月18日的45,702.83美元反弹至12月25日的49,856.13美元，周涨9.09%，结束此前连续下跌。反弹的宏观背景是中美经贸安排延期带来的风险偏好改善、美元回落与年末流动性偏薄；加密市场内部则伴随空头回补。12月21日比特币一度跌3.06%，12月22日单日涨6.67%，显示杠杆资金对短期消息高度敏感。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>量子安全叙事在本周出现边际变化。Anthropic发布研究，探索避免加密资产遭量子攻击的方法；这一进展不等于现有椭圆曲线密码已被攻破，也不等于比特币网络已完成抗量子升级，但可能缓和部分投资者对极端尾部风险的定价。比特币年内仍跌约43%，较历史高点大幅回撤，当前反弹仍属于高波动修复，尚不构成趋势反转的证据。<span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="recap">
+  <h2 class="sec-title"><span class="num">•</span>复盘小结</h2>
+  <p class="sec-desc">将数据、政策与价格放在同一框架下核对</p>
+  <div class="callout">
+    <b>主线：</b>本周宏观环境可概括为“通胀黏性确认、增长韧性仍在、紧缩预期固化”。核心PCE同比升至3.4%、三季度GDP终值4.3%、10年期美债升破5%，利率与通胀数据共同构成“更高更久”的组合；但11月耐用品订单与消费者信心走弱，显示高利率对住房与前瞻需求已产生抑制。政策端，美国国会在对华芯片管制上推进立法，同时中美经贸安排延长至2027年7月10日；日本央行将AI纳入加息考量，欧洲央行进入观察期；中国以财政、货币与资本市场稳市政策托底，但LPR连续19个月不变。
+  </div>
+  <p>资产价格的主线是“利率上行、美元回落、权益K形、黄金承压、铜与比特币反弹”。10年期美债上行约5bp、2年期上行约4bp，美元指数却回落0.17%，与年末头寸再平衡及风险偏好改善的市场解释相一致，但不足以确认单一因果；标普500上涨1.78%，费城半导体指数下跌4.43%，指数上涨主要伴随通信、能源、工业与金融的轮动，AI硬件估值则继续收缩。黄金连续第三周下跌，铜受智利Los Bronces停产扰动上涨1.34%，LME铝在规则干预与库存回升下跌至15个月新低，比特币在风险偏好回暖与空头回补中反弹9.09%。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+  <p>中国资产的信号是“政策底延续、估值分化加剧”。A股日均成交降至1.3144万亿元，创业板与科创50跌幅显著大于上证，资金从电子、通信转向软件、机器人、汽车与银行；港股受贸易安排延期与风险偏好回暖带动，恒指涨3.14%，但南向资金净卖出13.16亿港元。政策托底降低了尾部风险，盈利与风险溢价尚未形成向上的合力。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="review">
+  <h2 class="sec-title"><span class="num">•</span>上周情景回顾：W51三情景与本周实际路径</h2>
+  <p class="sec-desc">以W51设定的触发条件逐项核对，区分宏观变量误差与资产传导误差</p>
+  <table>
+    <caption>W51三情景命中情况｜<span class="ev ev-a">分析判断</span> 研究判断</caption>
+    <tr><th>情景</th><th>W51触发条件</th><th>本周实际</th><th>命中情况</th></tr>
+    <tr><td>通胀黏性再确认</td><td>核心PCE环比≥0.3%或同比高于预期；美联储官员延续鹰派表态；油价维持高位 → 短端上行、美元强、高估值成长承压</td><td>核心PCE环比+0.2%、同比+3.4%；10年期升破5%、2年期周升约4bp；美元指数-0.17%；标普+1.78%、费城半导体-4.43%</td><td>宏观方向部分命中；美元与权益方向未命中</td></tr>
+    <tr><td>数据温和、路径维持</td><td>核心PCE环比0.2%–0.3%符合预期；LPR维持不变；油价回落 → 收益率高位震荡、美元震荡、权益按盈利分化</td><td>核心PCE环比+0.2%、LPR不变；WTI-0.4%、布伦特+0.9%；10年期升破5%、美元回落、指数上涨、半导体下跌</td><td>数据基准命中；价格路径显著偏离</td></tr>
+    <tr><td>意外偏鸽或风险偏好改善</td><td>核心PCE明显低于预期；LPR下调；AI反弹且未现指引下修 → 短端快速重定价、美元回落、成长与贵金属修复</td><td>核心PCE未明显低于预期；LPR未下调；费城半导体-4.43%；黄金-0.6%；美元回落但成长分化</td><td>未命中；风险偏好改善主要来自贸易与轮动</td></tr>
+  </table>
+  <table>
+    <caption>W51验证位与本周实际｜<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></caption>
+    <tr><th>验证项</th><th>W51设定</th><th>本周实际</th><th>判定</th></tr>
+    <tr><td>2年期美债</td><td>4.90%</td><td>4.851%，周约+4bp</td><td>未触及上限</td></tr>
+    <tr><td>10年期美债</td><td>5.00%</td><td>5.028%，周约+5bp</td><td>升破验证位</td></tr>
+    <tr><td>美元指数</td><td>106.65（21个月高位）</td><td>106.11，周-0.17%</td><td>未突破；方向偏弱</td></tr>
+    <tr><td>标普500</td><td>7,300</td><td>7,430.93</td><td>站稳并上破</td></tr>
+    <tr><td>WTI原油</td><td>80美元</td><td>80.93（2月合约）</td><td>维持80上方；换月后仍站上</td></tr>
+    <tr><td>创业板指</td><td>2,350</td><td>2,189.33</td><td>跌破</td></tr>
+  </table>
+  <p class="src">以下为逐项定性复核，不作加权打分。事件命中不等同于资产方向判断正确，资产方向正确也不等同于幅度落在预设区间。<span class="ev ev-a">分析判断</span></p>
+  <table>
+    <caption>情景评价的五维复核｜<span class="ev ev-a">分析判断</span> 研究判断</caption>
+    <tr><th>维度</th><th>复核内容</th><th>本周表现</th><th>复核结论</th></tr>
+    <tr><td>事件判断</td><td>核心数据与政策节点是否兑现</td><td>PCE、GDP、LPR与地缘事件均落在窗口内；经贸安排延期为额外事件</td><td>基本兑现，存在额外事件</td></tr>
+    <tr><td>方向判断</td><td>资产价格方向是否正确</td><td>美债收益率方向命中；美元、标普与黄金方向偏离基准情景</td><td>明显分化</td></tr>
+    <tr><td>幅度判断</td><td>价格变化是否落在预设区间</td><td>10年期仅小幅破5%，2年期未达4.90%；标普与创业板偏离较大</td><td>部分落在区间</td></tr>
+    <tr><td>归因判断</td><td>主要驱动是否识别正确</td><td>贸易安排延期、年末再平衡与AI硬件轮动未被充分纳入</td><td>解释不足</td></tr>
+    <tr><td>时点判断</td><td>反应是否在窗口内发生</td><td>数据当日或次日反应明显；假期流动性影响价格形成</td><td>窗口内，流动性有干扰</td></tr>
+  </table>
+  <div class="callout">
+    <b>结论：</b>W51对“核心通胀黏性、利率维持高位”的判断得到较多支持：核心PCE同比3.4%、10年期美债升破5%、CME FedWatch的1月加息概率约85%。资产传导则出现明显分化：美元在收益率上行时下跌，标普500在利率上行时上涨，AI硬件单独下跌。宏观变量判断相对接近实际，资产映射的偏差集中在风险偏好与产业政策。中美经贸安排延期改善风险偏好、年末流动性变薄放大头寸再平衡、出口管制立法与AI硬件下跌在时点重合；这些因素可以解释方向分歧，但周度数据不足以验证单一因果。<span class="ev ev-a">分析判断</span>
+  </div>
+</section>
+
+<section id="scenario">
+  <h2 class="sec-title"><span class="num">•</span>下周事件树（2026.12.28–2027.1.1）</h2>
+  <p class="sec-desc">以FOMC纪要、中国12月PMI与跨年流动性为核心分界；情景按触发条件并列，不设概率权重</p>
+  <table>
+    <caption>三情景触发条件与价格反应｜<span class="ev ev-a">分析判断</span> 研究判断</caption>
+    <tr><th>情景</th><th>触发条件</th><th>价格反应</th><th>约束</th></tr>
+    <tr><td>鹰派确认，利率约束再占上风</td><td>FOMC纪要强调通胀上行风险并暗示1月后仍需加息；2年期升破4.90%、10年期升破5.10%；2年、5年、7年国债招标需求偏弱</td><td>短端与美元同步上行，高估值成长与半导体承压；黄金偏弱；曲线熊平或温和熊陡</td><td>纪要滞后于12月决议；市场已定价1月约85%，新增信息需来自“终点更高”而非“1月是否加息”</td></tr>
+    <tr><td>年末再平衡，结构性风险偏好延续</td><td>纪要未给出更强指引；中国12月制造业PMI回到49.5上方或政策落地加速；美元维持区间</td><td>美股高位震荡、价值与周期占优；港股与A股政策主题修复；半导体超跌反弹；黄金企稳</td><td>成交清淡放大价格信号；中国PMI为单月数据，政策落地存在时滞</td></tr>
+    <tr><td>供给或政策冲击，油价与波动率上行</td><td>伊朗或霍尔木兹局势升级；美国签署芯片法案并引发中国反制；油价升破95美元、VIX升破20</td><td>原油与黄金获得风险溢价；全球权益与亚洲科技承压；人民币与新兴市场汇率波动放大</td><td>地缘事件二元性强；假期流动性薄，价格可能跳空；中国政策应对可能缓和部分冲击</td></tr>
+  </table>
+  <table>
+    <caption>宏观确认条件与市场价格验证｜<span class="ev ev-a">分析判断</span> 研究判断</caption>
+    <tr><th>类别</th><th>观察项</th><th>判定标准</th></tr>
+    <tr><td>宏观确认</td><td>FOMC 12月会议纪要；中国12月官方制造业、非制造业与综合PMI；美国10月房价、芝加哥PMI、初请；2/5/7年期国债招标；芯片法案签署与中方反制；美伊局势</td><td>FOMC纪要决定加息路径的“终点”定价；中国PMI验证内需与政策效果；国债招标检验5%附近的需求；产业与地缘政策决定风险溢价方向</td></tr>
+    <tr><td>价格验证</td><td>10年期5.10%/4.95%；2年期4.90%/4.80%；美元106.50/105.50；标普7,500/7,300；费半10,000/9,500；上证3,600/3,500；布伦特95/88；黄金3,700/3,600；比特币50,000/45,000</td><td>点位用于判断市场是否按情景定价；单一突破不构成宏观逻辑成立的充分条件，需与成交、利率与美元方向交叉验证</td></tr>
+  </table>
+  <p class="src">阈值说明：表中利率、汇率、指数与商品点位多为整数关口、周内高低点或前一期收盘，属于技术观察位；PMI 49.5为荣枯线附近缓冲，VIX 16与20、A股日均成交1.5万亿元为本分析设定的经验观察线，并非历史分位或统计显著性阈值。除特别注明外，触发判断需至少两个相关指标同向确认，并以收盘价而非盘中瞬时突破为准。阈值仅用于跟踪情景是否兑现，不单独改变基准判断。<span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="levels">
+  <h2 class="sec-title"><span class="num">•</span>资产技术监测位</h2>
+  <p class="sec-desc">以12月24日或25日收盘为基准，列出整数关口与本周高低点；点位仅用于观察，不含方向预测</p>
+  <table>
+    <caption>跨资产观察位｜<span class="ev ev-m">市场</span> 市场数据</caption>
+    <tr><th>资产</th><th>最新收盘</th><th>上方观察位</th><th>下方观察位</th><th>位置含义</th></tr>
+    <tr><td>10年期美债收益率</td><td>5.028%</td><td>5.10% / 5.20%</td><td>5.00% / 4.90%</td><td>心理关口与本周收盘</td></tr>
+    <tr><td>2年期美债收益率</td><td>4.851%</td><td>4.90% / 5.00%</td><td>4.80% / 4.75%</td><td>W51验证位与整数位</td></tr>
+    <tr><td>美元指数</td><td>106.11</td><td>106.50 / 107</td><td>105.50 / 105</td><td>周内高点与整数位</td></tr>
+    <tr><td>标普500</td><td>7,430.93</td><td>7,500 / 历史高位</td><td>7,300 / 7,000</td><td>整数位、上周收盘与心理关口</td></tr>
+    <tr><td>纳斯达克</td><td>25,187.15</td><td>25,500 / 26,000</td><td>25,000 / 24,500</td><td>整数位与周内低点</td></tr>
+    <tr><td>费城半导体</td><td>9,743.25</td><td>10,000 / 10,194</td><td>9,500 / 9,000</td><td>12月18日收盘与整数位</td></tr>
+    <tr><td>上证指数</td><td>3,557.74</td><td>3,600 / 3,650</td><td>3,500 / 3,400</td><td>失守的整数位与下方支撑</td></tr>
+    <tr><td>创业板指</td><td>2,189.33</td><td>2,250 / 2,300</td><td>2,150 / 2,100</td><td>整数位与周内低点</td></tr>
+    <tr><td>布伦特2月</td><td>90.80</td><td>93.90 / 95</td><td>88 / 85</td><td>周内高点与整数位</td></tr>
+    <tr><td>现货黄金</td><td>3,636.76</td><td>3,700 / 3,750</td><td>3,600 / 3,567.83</td><td>整数位与周内低点</td></tr>
+  </table>
+  <p class="src">收益率上行对应债券价格下跌。表中点位为技术观察位，不构成交易指令。<span class="ev ev-m">市场</span></p>
+</section>
+
+<section id="alloc">
+  <h2 class="sec-title"><span class="num">•</span>条件性观点</h2>
+  <p class="sec-desc">由本周事实推出判断，再以检验变量、价格确认与失效条件跟踪该判断是否成立</p>
+  <table>
+    <caption>本周事实、由此形成的判断与验证条件｜<span class="ev ev-f">期货隐含</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></caption>
+    <colgroup><col style="width:9%"><col style="width:30%"><col style="width:30%"><col style="width:15.5%"><col style="width:15.5%"></colgroup>
+    <tr><th>维度</th><th>本周事实 → 判断</th><th>检验该判断的下一变量</th><th>价格确认</th><th>失效条件</th></tr>
+    <tr><td>美债与政策路径</td><td>10年期收于5.028%、2年期4.851%，FedWatch显示1月加息25bp概率约85% → 判断：1月继续加息为基准情形，10年期在5%上方维持高位</td><td>12月FOMC纪要（北京时间12月31日03:00）是否把通胀上行风险列为首要顾虑，并保留进一步紧缩措辞</td><td>2年期升破4.90%，10年期站稳5.10%</td><td>10年期回落至4.90%下方，且1月加息概率降至70%以下</td></tr>
+    <tr><td>美股与AI硬件</td><td>标普周涨1.78%，但费半跌4.43%，领涨集中于通信、能源、工业与金融 → 判断：AI硬件继续去估值，指数上涨依赖非AI轮动</td><td>芯片法案执行细则是否进一步限制对华设备出口，以及AI硬件公司是否下调订单或资本开支指引</td><td>费半跌破9,500，标普跌破7,300</td><td>费半收复10,000，且AI硬件订单指引未下修</td></tr>
+    <tr><td>A股与政策托底</td><td>LPR连续19个月不变，上证周跌1.71%、创业板跌6.37%，日均成交1.3144万亿元 → 判断：政策托底仍在，但估值修复的延续取决于增长数据</td><td>12月官方制造业PMI能否回到49.5（前值49.4）上方，元旦后日均成交能否回升至1.5万亿元</td><td>上证站稳3,600，创业板指收复2,250</td><td>PMI跌破49，或上证失守3,500</td></tr>
+    <tr><td>港股相对收益</td><td>恒指周涨3.14%跑赢A股，南向全周净卖出13.16亿港元 → 判断：本轮上涨由风险偏好与贸易安排延期驱动，资金面尚不足以支撑趋势性重估</td><td>南向资金能否转为连续净买入，并在22,500附近形成持仓支撑</td><td>恒指站稳22,500，恒生科技升破3,650</td><td>恒指跌破22,000，或南向净卖出重新扩大</td></tr>
+    <tr><td>铜</td><td>Los Bronces续停15个工作日，SMM测算影响约1.5万金属吨；COMEX铜周涨1.34% → 判断：涨幅以供应担忧下的情绪溢价为主，高利率与强美元限制上行高度</td><td>LME与国内铜库存能否继续去化，上海平水铜升水能否维持在4,000元/吨上方</td><td>COMEX铜站稳5.50美元/磅</td><td>COMEX铜跌破5.20美元/磅，或LME库存转为连续回升</td></tr>
+    <tr><td>铝</td><td>LME月内四次收紧交易规则，LME库存升至22.39万吨、国内铝锭社库42.9万吨；LME铝周跌5.78% → 判断：挤仓溢价被压平，价格重心下移至远期供需</td><td>12月29日隔日价差恢复交易后现货升水是否继续走低，LME库存是否延续累积</td><td>LME铝跌破2,550美元/吨</td><td>LME铝收复2,700美元/吨，且现货升水重新走阔</td></tr>
+    <tr><td>黄金</td><td>现货黄金周跌0.6%、连续三周下跌，10年期美债升至5.028% → 判断：加息预期抬高持有成本，但缺实际利率分解，不作单一归因</td><td>FOMC纪要的鹰派程度与美元指数方向；实际利率与通胀补偿分解缺失，暂不作单一归因</td><td>现货黄金跌破3,600美元/盎司</td><td>现货黄金收复3,700美元/盎司</td></tr>
+    <tr><td>比特币</td><td>比特币周涨9.09%至49,856.13美元，年内仍跌约43%，12月22日单日涨6.67% → 判断：反弹属空头回补与年末薄流动性下的高波动修复，趋势反转尚未确认</td><td>能否站稳48,000美元，期权隐含波动率是否回落，ETF资金是否转为净流入</td><td>反弹止步于50,000美元下方</td><td>站稳50,000美元且ETF资金转为连续净流入</td></tr>
+  </table>
+  <p class="src">表中判断均由本周可核事实推出；检验变量决定该判断能否延续，价格确认与失效条件以收盘价判定并与同一行的检验变量同向，单一价格突破不构成判断成立或失效的充分条件。<span class="ev ev-a">分析判断</span></p>
+</section>
+
+<section id="risk">
+  <h2 class="sec-title"><span class="num">•</span>风险登记册</h2>
+  <p class="sec-desc">按影响对象与传导路径列示，不设概率权重</p>
+  <table>
+    <caption>主要风险与验证指标｜<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-d">媒体/未独立确认</span><span class="ev ev-a">分析判断</span></caption>
+    <tr><th>风险</th><th>影响对象</th><th>传导路径</th><th>验证指标</th></tr>
+    <tr><td>核心通胀黏性与1月加息</td><td>全球利率、成长股估值</td><td>核心PCE同比3.4% → 加息预期固化 → 实际贴现率上行</td><td>FOMC纪要、2年期4.90%、FedWatch概率</td></tr>
+    <tr><td>10年期美债在5%上方继续上行</td><td>全球权益、房地产、信用</td><td>长端利率与期限溢价上行 → 估值压缩与融资成本上升</td><td>10年期5.10%、2/5/7年国债招标需求、30年期</td></tr>
+    <tr><td>芯片出口管制与中方反制</td><td>半导体、AI硬件、欧洲设备商</td><td>法案签署 → 许可与合规成本上升 → 订单与交付延迟</td><td>法案签署时点、执行细则、中方反制、费半</td></tr>
+    <tr><td>美国前瞻需求走弱</td><td>美股盈利、周期品</td><td>耐用品订单-1.6%、消费者信心92.2 → 资本开支与消费放缓</td><td>12月PMI、初请、核心资本品订单、住房销售</td></tr>
+    <tr><td>日元疲弱与日本央行正常化</td><td>日元、全球套息交易、EM</td><td>美日利差250–275bp → 日元162附近 → 输入性通胀与政策两难</td><td>美元/日元162、东京CPI、春季工资谈判</td></tr>
+    <tr><td>中国内需与信用修复偏慢</td><td>A股盈利、周期与消费</td><td>LPR不变、成交缩量 → 盈利预期偏弱 → 估值修复受限</td><td>12月PMI、社融与信贷、房地产销售</td></tr>
+    <tr><td>中东地缘与霍尔木兹通行</td><td>原油、通胀预期、航运</td><td>油轮遇袭或海峡受阻 → 风险溢价 → 通胀与央行紧缩压力</td><td>布伦特95、油轮运价与保险、EIA库存</td></tr>
+    <tr><td>加密资产杠杆与安全叙事</td><td>高贝塔资产、加密相关股</td><td>快速反弹 → 杠杆重建 → 清算与波动放大</td><td>比特币50,000/45,000、ETF流量、期权偏度</td></tr>
+  </table>
+</section>
+
+<section id="outlook">
+  <h2 class="sec-title"><span class="num">•</span>下周展望（2026.12.28–2027.1.1）</h2>
+  <p class="sec-desc">FOMC纪要与12月中国官方PMI为核心事件，跨年流动性使价格信号更易被放大</p>
+  <table>
+    <caption>关键日程与观察点｜<span class="ev ev-o">官方</span><span class="ev ev-a">分析判断</span> 官方日历与研究判断（北京时间）</caption>
+    <tr><th>日期</th><th>地区</th><th>事件</th><th>前值/预期</th><th>观察重点</th></tr>
+    <tr><td>12月28日 周一</td><td>美国/日本</td><td>美国11月商品贸易差额、零售与批发库存初值；达拉斯联储制造业指数；2年期690亿、5年期700亿美元国债招标；日本央行12月会议主要意见摘要、零售销售与工业产出</td><td>达拉斯联储前值6.8；日本央行已加息至1.5%</td><td>国债拍卖需求；日本央行对加息节奏的内部讨论</td></tr>
+    <tr><td>12月29日 周二</td><td>美国/欧洲</td><td>美国10月S&P/CS 20城房价指数、FHFA房价指数；7年期440亿美元国债招标；德国进口价格与零售销售、欧元区M3</td><td>Case-Shiller前值2.6%（预期2.4%）</td><td>房价与利率的滞后传导；长端国债需求</td></tr>
+    <tr><td>12月30日 周三</td><td>美国/日本</td><td>美国12月芝加哥PMI、EIA原油库存；FOMC 12月8–9日会议纪要（14:00 ET，北京时间12月31日03:00）；日本外汇干预数据；德国股市半日</td><td>芝加哥PMI前值57.4；EIA商用原油库存前值+80万桶</td><td>纪要的加息终点与通胀风险措辞；日本当局对日元的态度</td></tr>
+    <tr><td>12月31日 周四</td><td>中国/美国</td><td>中国12月官方制造业、非制造业与综合PMI；美国初请失业金；美股正常开市、美债14:00 ET提前收市；港股下午休市；日本、韩国、德国、意大利休市</td><td>中国制造业PMI前值49.4、非制造业49.7；美国初请前值18.1万</td><td>中国内需与生产是否回到扩张区间；跨年资金与成交</td></tr>
+    <tr><td>1月1日 周五</td><td>全球</td><td>元旦假期，全球多数主要市场休市，无重要经济数据</td><td>—</td><td>地缘与政策消息在薄流动性下的跳空风险</td></tr>
+    <tr><td>窗口外</td><td>中国/美国</td><td>1月4日中国财新制造业PMI；1月8日美国12月非农；1月26–27日FOMC</td><td>—</td><td>下一阶段的增长与政策验证</td></tr>
+  </table>
+  <div class="callout">
+    <b>核心事件：</b>FOMC会议纪要与12月中国官方PMI是下周最重要的两项信息。纪要若确认“通胀风险仍偏上行、1月后可能继续加息”，将与1月约85%的加息定价形成叠加，推升2年期与美元；若纪要更强调“数据依赖、未预设路径”，则3月累计加息50bp的概率可能从62.4%回落。中国制造业PMI前值49.4，若回到49.5上方并伴随新订单改善，将支持政策托底向盈利修复过渡；若继续低于49，A股的风格分化可能延续。<span class="ev ev-o">官方</span><span class="ev ev-f">期货隐含</span><span class="ev ev-a">分析判断</span>
+  </div>
+  <div class="callout data">
+    <b>流动性与事件风险：</b>12月31日美股正常开市、美债提前收市，欧洲与日本多个市场休市，港股半日交易；跨年时点成交清淡，价格对头条消息的敏感度上升。12月28–29日合计1830亿美元国债招标将直接检验5%附近的长端需求。芯片法案签署与中方反制、伊朗与霍尔木兹局势、以及日元在162附近的表现，均可能在薄流动性下放大波动。<span class="ev ev-o">官方</span><span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span>
+  </div>
+</section>
+
+<section id="appendix">
+  <h2 class="sec-title"><span class="num">•</span>口径附录：取价时点、合约与证据层级</h2>
+  <p class="sec-desc">同一指标在不同来源存在取价时点、调查方法与统计定义差异，此处集中列明</p>
+  <table>
+    <caption>主要口径裁决</caption>
+    <tr><th>指标</th><th>主口径</th><th>其他读数或限制</th><th>处理方式</th></tr>
+    <tr><td>美国PCE</td><td>BEA 12月23日：11月PCE同比3.8%、环比0.1%；核心同比3.4%、环比0.2%</td><td>10月整体同比由3.8%上修至3.9%；核心3.4%为2023年11月以来最高；部分调查预期3.3%、部分3.4%</td><td>采用官方读数；不将预期差作为主要结论；以“核心同比高于前值、环比低于触发阈值”描述</td></tr>
+    <tr><td>美国GDP</td><td>BEA三季度终值4.3%，与二修持平；Q2为2.2%</td><td>个人消费由4.2%下修至3.9%；设备投资+22%；库存拉动1.82pct</td><td>区分终值与初值；不将单季高增长外推为长期增速</td></tr>
+    <tr><td>美债收益率</td><td>12月24日纽约尾盘：2年期4.851%、10年期5.028%、30年期5.432%</td><td>W51记录的12月18日收盘为2年4.8131%、10年4.9752%、30年5.3683%；部分终端在4.98%附近取10年基准</td><td>周变动按来源汇总并取整至基点；跨终端1–2bp差异不改变方向；不以不同终端精确相减</td></tr>
+    <tr><td>美元指数</td><td>ICE美元指数12月24日106.11，周-0.17%</td><td>另有终端以106.44至106.13计算约-0.29%；W51采用约106.08的跨时点读数</td><td>以ICE周度口径为主；不与W51近似值直接拼接计算周变动</td></tr>
+    <tr><td>美股与波动率</td><td>12月24日收盘：标普7,430.93（周+1.78%）、道指50,539.15（+1.95%）、纳指25,187.15（+1.20%）、费半9,743.25（-4.43%）</td><td>VIX 14.82，周-14.78%；部分来源标普周涨幅1.75%，因12月18日基准值7,304.71与7,301.33差异</td><td>以同源收盘7,301.33回算1.78%；注明部分来源1.75%的基准差异，不混用</td></tr>
+    <tr><td>WTI原油</td><td>WTI 2月80.93美元，周-0.4%</td><td>W51为WTI 1月81.25美元，周+5.25%；12月22日WTI 2月一度84.34</td><td>合约换月，二者不可直接相减；周度涨跌采用来源对2月合约的统计</td></tr>
+    <tr><td>布伦特与金属</td><td>布伦特2月90.80美元（周+0.9%）；现货黄金3,636.76（周-0.6%）；现货白银42.744（周-0.32%）；COMEX铜12月5.455美元/磅（周+1.34%）</td><td>COMEX黄金2月3,649.50（周-0.85%）；COMEX白银3月42.753（周-0.89%）；LME铜3个月12,004.50美元（周+0.44%）；LME铝3个月2,582.50美元（周-5.78%）；LME官方场内收盘12月23日铝2,622.50、铜11,899.50；长江有色网按12月18日2,737.0计铝周跌5.63%</td><td>LME金属取3个月电子盘收盘，周涨跌由12月18日基准同源回算；官方场内收盘取价时点不同，不混用；铝周跌幅的基准差异（2,741.0与2,737.0）不改变方向；COMEX与LME分列，不互相替代</td></tr>
+    <tr><td>A股与港股</td><td>A股12月25日收盘、港股12月24日收盘；周度基准12月18日</td><td>上证周-1.71%、创业板-6.37%；恒指+3.14%、恒生科技+1.94%；港股因圣诞假期仅四个交易日</td><td>A/H收盘日不同，周度分别回算，不跨市场合并；全周成交6.57万亿元与日均1.3144万亿元分列</td></tr>
+    <tr><td>两融与南向资金</td><td>融资余额12月24日2.0452万亿元、12月21日2.0653万亿元；证券时报全周两融净卖出逾129亿元</td><td>两融余额与净卖出统计时点、科目存在差异；南向全周净卖出13.16亿港元</td><td>融资余额变动与媒体净卖出额分列，不强行闭合；南向资金以港股通全周净额为准</td></tr>
+    <tr><td>比特币</td><td>BTC123日收盘：12月18日45,702.83、12月25日49,856.13；周+9.09%</td><td>W51采用12月18日晚间媒体快照43,925；BTC123年内-43.03%</td><td>周度以BTC123同源收盘回算；不与W51媒体快照拼接；年内涨跌注明数据源</td></tr>
+    <tr><td>日本东京CPI</td><td>12月东京都区部中旬速报值，2025年=100；核心剔除生鲜，核心核心剔除生鲜与能源</td><td>核心前值有2.8%与2.9%两种表述，系修正前后差异</td><td>采用总务省口径；注明“东京”非全国CPI；核心与核心核心分列</td></tr>
+    <tr><td>中国利率与资金</td><td>中债10年1.55%（12月25日）；活跃券10年1.529%；DR001 1.2335%、DR007 1.2935%</td><td>W51 10年1.50%；本周较上周五约+4.7bp；30年1.96%</td><td>中债曲线用于期限水平，活跃券用于交易读数；不同口径不混用</td></tr>
+    <tr><td>央行操作</td><td>隔夜逆回购投放8365亿元、到期10650亿元，净回笼2285亿元；MLF投放2000亿元、到期4000亿元</td><td>12月买断式逆回购净投放2000亿元，使中期流动性净投放为0</td><td>逆回购、MLF与买断式逆回购分列；不将不同工具简单相加为“净投放”</td></tr>
+    <tr><td>政策概率</td><td>CME FedWatch 12月24日：1月加息25bp约85%；3月累计加息50bp约62.4%</td><td>不同终端展示时点略有差异；目标区间概率分布与SOFR期货隐含均值不是同一变量</td><td>仅采用FedWatch概率，注明观察时点；不与SOFR隐含利率直接换算或比较</td></tr>
+  </table>
+  <table>
+    <caption>关键市场数据复现路径｜<span class="ev ev-m">市场</span> 供应商、代码、观察时点与计算规则</caption>
+    <tr><th>数据</th><th>供应商/代码</th><th>观察时点</th><th>计算与取整规则</th></tr>
+    <tr><td>美股指数与波动率</td><td>Westock Data：us.INX、us.IXIC、us.DJI、us.IWM；CBOE VIX（Investing.com历史表）</td><td>2026年12月24日收盘；基准12月18日</td><td>(期末收盘÷期初收盘-1)×100，保留两位；VIX同法；指数周涨跌均用同源收盘回算</td></tr>
+    <tr><td>费城半导体</td><td>PHLX SOX（cnyes；HistoryofMarket复核）</td><td>12月24日9,743.25；基准12月18日10,194.41</td><td>(9,743.25÷10,194.41-1)×100=-4.43%；周度取来源四舍五入值</td></tr>
+    <tr><td>美债收益率</td><td>纽约尾盘综合报价（新华财经、华尔街见闻12月25日早餐）</td><td>12月24日；基准为W51记录的12月18日收盘</td><td>2年4.851%、10年5.028%、30年5.432%；周变动按来源汇总并取整至1bp；2/10利差由展示值相减</td></tr>
+    <tr><td>美股行业</td><td>S&amp;P 500行业SPDR基金收盘价（WiseView/TheStreet周度表）</td><td>12月24日；基准12月18日</td><td>按基金价格周涨跌排序；为行业基金代理，不是GICS行业指数官方回报</td></tr>
+    <tr><td>A股指数与行业</td><td>东方财富Choice：000001.SH、399001.SZ、399006.SZ、000688.SH、000300.SH；申万二级行业板块</td><td>12月25日收盘；基准12月18日</td><td>指数按同源收盘回算；行业按申万二级周涨跌幅排序；成交额为沪深两市日成交额合计</td></tr>
+    <tr><td>港股与南向资金</td><td>恒生指数公司/东方财富：HSI、HSTECH、HSCEI；港股通沪、深净额</td><td>12月24日收盘；基准12月18日</td><td>港股仅四个交易日；指数按同源收盘回算；南向净额为港股通沪、深日度净额合计</td></tr>
+    <tr><td>商品</td><td>ICE布伦特2月、NYMEX WTI 2月（CLG27）、XAU/USD、XAG/USD、COMEX铜12月（HGZ26）；LME铜、铝3个月电子盘</td><td>12月24日收盘/结算；基准12月18日</td><td>周涨跌采用对应合约或现货的周度值；WTI由1月换2月，不与W51的1月合约直接相减；LME铝周跌-5.78%=2,582.50÷2,741.0-1，LME铜+0.44%=12,004.50÷11,952.0-1</td></tr>
+    <tr><td>汇率与人民币</td><td>ICE美元指数；USDJPY、USDCNH、USDCNY（Westock Data）；CFETS中间价</td><td>12月24日纽约尾盘、12月25日在岸收盘</td><td>美元指数周变动取ICE口径；人民币升值幅度=-[(期末USD/CNY÷期初)-1]×100</td></tr>
+    <tr><td>比特币</td><td>BTC123历史价格表收盘序列</td><td>12月25日收盘；基准12月18日收盘</td><td>(49,856.13÷45,702.83-1)×100=+9.09%；日涨跌用相邻日收盘计算</td></tr>
+    <tr><td>A股资金</td><td>上交所、深交所两融数据；东方财富Choice行业资金流；港交所港股通</td><td>12月21–25日；融资余额截至12月24日</td><td>融资余额作时点差；两融净卖出采用证券时报汇总，因统计时点不同不与余额差强行闭合；行业主力资金按Choice净流入排序</td></tr>
+    <tr><td>政策概率</td><td>CME FedWatch Tool</td><td>2026年12月24日快照</td><td>读取2027年1月与3月会议的目标区间概率；不与SOFR期货隐含均值直接换算或比较</td></tr>
+  </table>
+  <div class="callout data">
+    <b>来源分级：</b>A级为政府统计、监管公告与官方声明，包括美国经济分析局、美国人口普查局、美国劳工部、日本总务省、厚生劳动省、日本央行、欧洲央行、中国人民银行、国家统计局、中国财政部、中国证监会、商务部与交易所。B级为交易所结算、专业数据商与市场序列，包括CME FedWatch、ICE、NYMEX、ICE布伦特、COMEX、LME、中债估值、东方财富与BTC123。C级为通讯社与主流财经媒体，包括新华财经、财联社、华尔街见闻、证券时报、第一财经、21世纪经济报道与经济参考报。D级为媒体转引、机构观点、单方面声明与尚未独立确认的归因。分析判断单独标注，不归入来源等级。12月26日之后的数据属于下一观察窗口。<span class="ev ev-a">分析判断</span>
+  </div>
+</section>
+
+<section id="sources">
+  <h2 class="sec-title"><span class="num">•</span>来源索引</h2>
+  <p class="sec-desc">关键一手文件、官方日程与市场数据源；网页内容以发布机构原始版本为准</p>
+  <table>
+    <caption>主要来源链接</caption>
+    <tr><th>机构</th><th>文件</th><th>时间口径</th><th>链接</th></tr>
+    <tr><td>美国经济分析局</td><td>Personal Income and Outlays, November 2026</td><td>2026年12月23日</td><td><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026">11月PCE发布页</a></td></tr>
+    <tr><td>美国经济分析局</td><td>GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, Q3 2026</td><td>2026年12月23日</td><td><a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd">三季度GDP终值发布页</a></td></tr>
+    <tr><td>美国人口普查局</td><td>Monthly Advance Report on Durable Goods, November 2026</td><td>2026年12月23日</td><td><a href="https://www.census.gov/manufacturing/m3/adv/current/index.html">11月耐用品订单发布页</a></td></tr>
+    <tr><td>美国人口普查局</td><td>Monthly New Residential Sales, November 2026</td><td>2026年12月23日</td><td><a href="https://www.census.gov/construction/nrs/current/index.html">11月新屋销售发布页</a></td></tr>
+    <tr><td>美国劳工部</td><td>Initial Claims（截至12月19日当周）</td><td>2026年12月23日</td><td><a href="https://oui.doleta.gov/unemploy/claims.asp">失业金申请数据</a></td></tr>
+    <tr><td>美联储</td><td>FOMC会议日历与12月8–9日会议信息</td><td>2026年12月9日；纪要12月30日</td><td><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">FOMC日历</a></td></tr>
+    <tr><td>美国财政部</td><td>Daily Treasury Yield Curve Rates</td><td>2026年12月24日</td><td><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve">国债收益率曲线</a></td></tr>
+    <tr><td>CME Group</td><td>CME FedWatch Tool（12月24日快照）</td><td>2026年12月24日</td><td><a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html">FedWatch</a></td></tr>
+    <tr><td>日本总务省</td><td>Consumer Price Index, December 2026, Ku-area of Tokyo (preliminary)；Labour Force Survey, November 2026</td><td>2026年12月25日</td><td><a href="https://www.stat.go.jp/english/whatsnew/index.html">12月25日发布清单</a>；<a href="https://www.stat.go.jp/english/data/cpi/index.html">CPI栏目</a></td></tr>
+    <tr><td>日本央行</td><td>12月货币政策决议、植田和男讲话</td><td>2026年12月18日、24日</td><td><a href="https://www.boj.or.jp/en/mopo/mpmdeci/index.htm">货币政策决议</a>；<a href="https://www.boj.or.jp/en/announcements/index.htm">公告与讲话</a></td></tr>
+    <tr><td>欧洲央行</td><td>12月货币政策决议与新闻发布会</td><td>2026年12月17日</td><td><a href="https://www.ecb.europa.eu/press/pr/date/2026/html/index.en.html">ECB决议与预测</a></td></tr>
+    <tr><td>中国人民银行</td><td>12月LPR公告</td><td>2026年12月21日</td><td><a href="https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/index.html">LPR公告</a></td></tr>
+    <tr><td>国家统计局</td><td>中国采购经理指数发布</td><td>2026年12月31日</td><td><a href="https://www.stats.gov.cn/sj/zxfb/">统计数据发布</a></td></tr>
+    <tr><td>中国债券信息网</td><td>中国国债收益率曲线</td><td>2026年12月25日</td><td><a href="https://yield.chinabond.com.cn/">收益率曲线</a></td></tr>
+    <tr><td>上交所、港交所</td><td>2027年休市安排与香港证券市场假期</td><td>2027年1月1日</td><td><a href="https://www.sse.com.cn/disclosure/dealinstruc/closed/">上交所休市安排</a>；<a href="https://www.hkex.com.hk/">港交所</a></td></tr>
+    <tr><td>WiseView / TheStreet</td><td>Stock Market Week in Review: Week of 2026-12-21</td><td>2026年12月25日</td><td><a href="https://wiseview.ai/news/stock-market-week-in-review-week-of-2026-12-21">周度行业与指数表</a></td></tr>
+    <tr><td>Investing.com</td><td>CBOE Volatility Index Historical Data</td><td>2026年12月24日</td><td><a href="https://ca.investing.com/indices/volatility-s-p-500-historical-data?cid=1096487">VIX历史表</a></td></tr>
+    <tr><td>cnyes</td><td>费城半导体指数（SOX）行情页</td><td>2026年12月24日</td><td><a href="https://invest.cnyes.com/index/GI/SOX">SOX收盘与周度</a></td></tr>
+    <tr><td>东方财富</td><td>指数与行业板块历史行情</td><td>2026年12月18–25日</td><td><a href="https://quote.eastmoney.com/">东方财富行情</a></td></tr>
+    <tr><td>新华财经</td><td>PCE、A股周度与政策报道</td><td>2026年12月23–26日</td><td><a href="https://www.cnfin.com/">新华财经</a></td></tr>
+    <tr><td>财联社</td><td>美股收盘、港股周度、下周财经日历</td><td>2026年12月24–25日</td><td><a href="https://www.cls.cn/">财联社</a></td></tr>
+    <tr><td>华尔街见闻</td><td>12月25日财经早餐：市场收盘与美债数据</td><td>2026年12月25日</td><td><a href="https://caifuhao.eastmoney.com/news/20261225071831637823890">12月25日早餐</a></td></tr>
+    <tr><td>证券时报</td><td>A股周度成交、两融与资金结构</td><td>2026年12月26日</td><td><a href="https://www.stcn.com/">证券时报</a></td></tr>
+    <tr><td>BTC123</td><td>比特币历史价格表</td><td>2026年12月21–25日</td><td><a href="https://history.btc123.fans/">BTC历史数据</a></td></tr>
+  </table>
+  <p class="src">关键宏观数据链接至具体发布页；行情数据在复现表列明供应商、代码、观察时点与计算规则；通讯社与财经媒体门户仅作政策报道和市场汇总入口。不同来源在取价时点、合约月份与统计样本上存在差异，详见口径附录。<span class="ev ev-m">市场</span><span class="ev ev-a">分析判断</span></p>
+</section>
+
+<div class="footer-disclaimer">
+  <p><span class="fname">Snail-Bird Investment</span> · 全球宏观周报 · 2026年12月第4周复盘与12月第5周展望</p>
+  <p>资料基于公开披露文件与市场行情整理，数据以各发布机构原始公告为准；文中机构预测、情景阈值与条件性观点为研究性判断。编制者非持牌金融顾问。以上内容为宏观信息整理与研究分析，不构成投资建议。</p>
+  <p>Snail-Bird Investment针对网络内容的整合分享</p>
+</div>
+
+</main>
+</body>
+</html>
