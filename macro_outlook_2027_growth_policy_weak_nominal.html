@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027年宏观经济展望：增长中枢下移，政策托底，名义增长偏弱</title>
+<style>
+:root{
+  --navy:#123a5c; --navy2:#1d4b76; --gold:#b08a3e; --gold-soft:#efe3cb;
+  --bg:#f2f5f9; --card:#ffffff; --line:#dde5ee; --txt:#22303f; --muted:#6a7c90; --blue:#eef4fb;
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--bg);color:var(--txt);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Source Han Sans SC",Arial,sans-serif;
+  font-size:15px;line-height:1.78;}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 56px;}
+.serif{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",SimSun,serif;}
+.kai{font-family:"Kaiti SC","STKaiti","KaiTi",serif;}
+.num{font-family:"Bahnschrift","DIN Alternate","Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.3px;}
+
+/* hero */
+.hero{position:relative;margin:0 -18px 0;padding:48px 46px 34px;
+  background:linear-gradient(135deg,#0b2138 0%,#14395d 58%,#1f5079 100%);
+  color:#fff;border-bottom:4px solid var(--gold);overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.10);box-shadow:0 0 0 36px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.02);}
+.hero .kicker{font-size:11.5px;letter-spacing:4px;color:#d9c193;margin-bottom:18px;text-transform:uppercase;}
+.hero h1{font-size:34px;line-height:1.3;margin:0 0 6px;font-weight:700;letter-spacing:1px;}
+.hero h1 span{color:#e2c58c;}
+.hero .sub{font-size:15px;color:#c8d9ea;margin:8px 0 26px;letter-spacing:.5px;}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:12px;color:#a8bfd5;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;}
+.hero .meta b{color:#fff;font-weight:600;}
+
+/* lead */
+.lead{margin:-20px 8px 26px;position:relative;z-index:2;background:#fff;border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:4px;padding:20px 24px;box-shadow:0 8px 22px rgba(18,58,92,.07);}
+.lead p{margin:0;font-size:15px;color:#2a3b4d;}
+.lead b{color:var(--navy);}
+
+/* kpi */
+.kpi{width:calc(100% + 20px);border-collapse:separate;border-spacing:10px;margin:0 -10px 20px;}
+.kpi td{width:33.3%;background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);
+  border-radius:4px;padding:14px 14px 12px;vertical-align:top;}
+.kpi td:nth-child(even){border-top-color:var(--gold);}
+.kpi .v{display:block;font-size:24px;line-height:1.2;color:var(--navy);font-weight:700;}
+.kpi .v small{font-size:13px;font-weight:600;}
+.kpi .k{display:block;font-size:12.5px;color:#33475b;margin-top:6px;font-weight:600;}
+.kpi .s{display:block;font-size:11px;color:#93a4b6;margin-top:3px;}
+
+/* toc */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 22px;}
+.toc a{font-size:12.5px;color:#2c4a68;text-decoration:none;border:1px solid #dbe3ec;background:#fff;border-radius:20px;padding:5px 15px;letter-spacing:.5px;}
+.toc a b{color:var(--gold);font-weight:700;margin-right:4px;font-family:"Bahnschrift","DIN Alternate",Arial,sans-serif;}
+.toc a:hover{border-color:var(--gold);color:#7d5d21;}
+
+/* sections */
+section{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 30px 24px;margin-bottom:22px;}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:0 0 4px;}
+.sec-head .no{font-size:12px;color:#fff;background:var(--navy);padding:2px 9px;border-radius:3px;letter-spacing:1.5px;font-weight:600;position:relative;top:-3px;}
+h2{font-size:22px;color:var(--navy);margin:0;font-weight:700;letter-spacing:.5px;}
+h3{font-size:15px;color:var(--navy2);margin:26px 0 10px;padding-left:11px;border-left:3px solid var(--gold);letter-spacing:.3px;}
+p{margin:8px 0;}
+.verdict{background:var(--blue);border-radius:0 4px 4px 0;border-left:4px solid var(--navy2);padding:13px 18px;margin:14px 0 6px;font-size:14.5px;}
+.verdict b{color:var(--navy);}
+
+/* tables */
+table.t{width:100%;border-collapse:collapse;margin:12px 0 6px;font-size:13.5px;line-height:1.68;}
+table.t thead th{background:var(--navy);color:#fff;text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px;letter-spacing:.5px;}
+table.t td{padding:10px 11px;border-bottom:1px solid #e6ecf4;vertical-align:top;}
+table.t tbody tr:nth-child(even) td{background:#fafcfe;}
+table.t td:first-child{font-weight:600;color:var(--navy);white-space:nowrap;}
+table.t small{display:block;font-weight:400;color:var(--muted);font-size:11.5px;margin-top:2px;}
+
+/* figures */
+figure{margin:16px 0 6px;}
+.fig-title{font-size:12.5px;color:var(--navy);font-weight:700;letter-spacing:.5px;margin-bottom:6px;display:flex;align-items:center;gap:8px;}
+.fig-title::before{content:"";width:16px;height:2px;background:var(--gold);display:inline-block;}
+.fig-box{border:1px solid var(--line);border-radius:6px;padding:16px 14px 10px;background:linear-gradient(180deg,#fcfdff,#f7fafd);overflow-x:auto;}
+.fig-box svg{min-width:600px;}
+figcaption{font-size:11.5px;color:#8595a7;margin-top:8px;line-height:1.65;}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:11.5px;color:#58697c;margin-top:8px;}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;position:relative;top:1px;}
+
+/* two column */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px;}
+.panel{min-width:0;border:1px solid var(--line);border-radius:5px;padding:16px 18px;background:#fbfcfe;}
+.panel.gold{background:#fdfaf3;border-color:#ecdfc6;}
+.panel h4{margin:0 0 10px;font-size:14px;color:var(--navy);letter-spacing:.5px;display:flex;align-items:center;gap:8px;}
+.panel.gold h4{color:#7d5d21;}
+.panel h4 em{font-style:normal;font-size:11px;color:#fff;background:var(--navy);border-radius:2px;padding:1px 7px;font-weight:600;letter-spacing:1px;}
+.panel.gold h4 em{background:var(--gold);}
+ol.pts,ul.pts{margin:0;padding-left:0;list-style:none;}
+ol.pts li,ul.pts li{position:relative;padding-left:24px;margin:9px 0;font-size:13.5px;}
+ol.pts{counter-reset:c;}
+ol.pts li::before{counter-increment:c;content:counter(c,decimal-leading-zero);position:absolute;left:0;top:1px;
+  font-family:"Bahnschrift","DIN Alternate",Arial,sans-serif;font-size:12px;color:var(--gold);font-weight:700;}
+ul.pts li::before{content:"";position:absolute;left:6px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--gold);}
+.panel li b{color:var(--navy);}
+
+/* chains */
+.chain{border:1px dashed #cfdae6;border-radius:5px;padding:12px 16px;margin:9px 0;background:#fbfcfe;font-size:14px;}
+.chain b{color:var(--gold);}
+.chain .arrow{color:#9fb3c8;margin:0 4px;}
+
+/* risk */
+.risk{margin-top:18px;padding:16px 20px;background:#fff7f4;border-left:4px solid var(--gold);border-radius:0 4px 4px 0;font-size:13.5px;color:#5c4a3c;}
+.risk h4{margin:0 0 8px;font-size:13.5px;color:#8a5a2b;letter-spacing:.5px;}
+.risk ol{margin:0;padding-left:20px;}
+.risk li{margin:6px 0;}
+
+/* footer */
+.foot{margin-top:26px;background:#0f2a44;color:#c6d4e3;border-radius:6px;padding:22px 26px;font-size:12px;line-height:1.8;}
+.foot h4{color:#fff;margin:0 0 10px;font-size:13.5px;letter-spacing:1px;font-weight:600;}
+.foot ol{margin:0;padding-left:18px;columns:2;column-gap:32px;}
+.foot li{margin:4px 0;break-inside:avoid;}
+.foot .disc{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);color:#8ea4bb;}
+
+@media (max-width:720px){
+  .hero{padding:34px 22px 26px;}
+  .hero h1{font-size:26px;}
+  section{padding:20px 16px;}
+  .cols{grid-template-columns:1fr;}
+  .kpi td{display:block;width:100%;}
+  table.t{display:block;overflow-x:auto;}
+  .foot ol{columns:1;}
+}
+@media print{
+  body{background:#fff;}
+  .hero{margin:0 0 18px;}
+  section{break-inside:avoid;border:none;padding:8px 0;}
+  .lead{box-shadow:none;margin-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">2027 Annual Macro Outlook</div>
+  <h1 class="serif">2027年宏观经济展望<br><span>增长中枢下移，名义增长偏弱</span></h1>
+  <p class="sub">海外加息步入尾声，国内增长温和换挡：21 份机构年度观点汇总</p>
+  <div class="meta">
+    <span><b>资料范围</b>　ima 订阅知识库（长安投研、全球经济及金融行业权威研报）</span>
+    <span><b>样本区间</b>　2026 年 11 月—12 月发布的 2027 年度展望</span>
+    <span><b>检索日期</b>　2026 年 12 月 30 日</span>
+  </div>
+</header>
+
+<div class="lead">
+  <p class="kai">2027 年宏观经济的基本特征可以概括为三个方面。一是海外货币紧缩进入尾声，但终点利率与降息时点仍有分歧，AI 相关投资成为美国经济增长的主要支撑。二是国内增长中枢下移至 <b>4.5%</b> 左右，价格低位运行使名义增速维持在 <b>5%</b> 上下，增长对总量刺激的依赖下降。三是政策延续“更加积极”的财政与“适度宽松”的货币取向，重心在于提高资金使用效率，超预期大规模刺激的可能性较低。对应到资产上，名义增长偏弱意味着由盈利驱动的指数级行情概率不高，结构配置的重要性上升。</p>
+</div>
+
+<table class="kpi">
+  <tr>
+    <td><span class="v num">4.5<small>%</small></span><span class="k">2027 年 GDP 增长目标</span><span class="s">东海期货、光大期货；西南证券预计 4.5%—5%</span></td>
+    <td><span class="v num">5.0–5.2<small>%</small></span><span class="k">名义 GDP 增速</span><span class="s">实际 4.5% ＋ 平减指数 0.5%—0.7%</span></td>
+    <td><span class="v num">0.7<small>%</small></span><span class="k">CPI 中枢</span><span class="s">光大期货、西南证券一致</span></td>
+  </tr>
+  <tr>
+    <td><span class="v num">6–11<small>%</small></span><span class="k">出口增速（美元计）</span><span class="s">光大期货；西南证券预计 10%</span></td>
+    <td><span class="v num">12.0–12.5</span><span class="k">赤字、特别国债与专项债合计（万亿元）</span><span class="s">浦银国际；2026 年为 11.59 万亿元</span></td>
+    <td><span class="v num">4.25–4.50<small>%</small></span><span class="k">2027 年末联邦基金利率主流预测区间</span><span class="s">国盛、浦银、民银；点阵图中值 4.625%</span></td>
+  </tr>
+</table>
+
+<nav class="toc">
+  <a href="#global"><b>01</b>海外：加息周期步入尾声</a>
+  <a href="#china"><b>02</b>中国：增长中枢下移，政策托底</a>
+  <a href="#views"><b>03</b>共识与分歧</a>
+  <a href="#assets"><b>04</b>大类资产配置含义</a>
+  <a href="#risk"><b>05</b>风险提示</a>
+</nav>
+
+<!-- ============================= 01 全球 ============================= -->
+<section id="global">
+  <div class="sec-head"><span class="no">01</span><h2 class="serif">海外：加息周期步入尾声，AI 投资支撑增长</h2></div>
+  <div class="verdict"><b>观点：</b>美联储于 2026 年 9 月重启加息、12 月再加息 25bp，联邦基金目标区间升至 4.00%—4.25%。机构对 2027 年的基准预期是再加息 1—2 次、集中在上半年完成，下半年保持观望，年内降息概率不高；分歧主要在终点水平（4.25%—4.50% 或 4.50%—4.75%）以及降息何时进入讨论。支撑继续加息的因素是核心通胀黏性与财政退税形成的消费惯性，制约因素则是实际工资转负、油价基数抬高以及 AI 资本开支放缓的可能。</div>
+
+  <figure>
+    <div class="fig-title">图表1：各机构对 2027 年末联邦基金目标利率的预测</div>
+    <div class="fig-box"><svg viewBox="0 0 760 360" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="各机构对2027年末联邦基金利率的预测区间" style="display:block;max-width:760px;margin:0 auto"><line x1="178.0" y1="20" x2="178.0" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="178.0" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3.25</text><line x1="247.4" y1="20" x2="247.4" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="247.4" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3.50</text><line x1="316.9" y1="20" x2="316.9" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="316.9" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3.75</text><line x1="386.3" y1="20" x2="386.3" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="386.3" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.00</text><line x1="455.7" y1="20" x2="455.7" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="455.7" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.25</text><line x1="525.1" y1="20" x2="525.1" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="525.1" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.50</text><line x1="594.6" y1="20" x2="594.6" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="594.6" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.75</text><line x1="664.0" y1="20" x2="664.0" y2="330" stroke="#e3e9f1" stroke-width="1"/><text x="664.0" y="346.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >5.00</text><line x1="559.9" y1="14" x2="559.9" y2="330" stroke="#a9b9cb" stroke-width="1" stroke-dasharray="3 3"/><text x="559.9" y="10.0" font-size="10" fill="#8799ad" text-anchor="middle" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >点阵图中值 4.625</text><text x="166.0" y="52.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >联邦基金利率（2026 年末）</text><rect x="386.3" y="42.5" width="69.4" height="12" rx="6" fill="#8fa3b8" opacity="0.9"/><text x="464.7" y="52.5" font-size="11" fill="#7d8fa3" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.00–4.25</text><text x="166.0" y="81.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >FOMC 点阵图（2027 中值）</text><circle cx="559.9" cy="77.5" r="5.6" fill="#123a5c" stroke="#fff" stroke-width="1.5"/><text x="568.9" y="81.5" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.625</text><text x="166.0" y="110.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >市场定价（终端，年中）</text><circle cx="552.9" cy="106.5" r="5.6" fill="#123a5c" stroke="#fff" stroke-width="1.5"/><text x="561.9" y="110.5" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.60</text><text x="166.0" y="139.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >德意志银行（2027 年末）</text><circle cx="559.9" cy="135.5" r="5.6" fill="#123a5c" stroke="#fff" stroke-width="1.5"/><text x="568.9" y="139.5" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.625</text><text x="166.0" y="168.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >冠通期货 · 机构样本</text><rect x="421.0" y="158.5" width="208.3" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><text x="638.3" y="168.5" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.125–4.875</text><text x="166.0" y="197.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >粤开证券</text><rect x="525.1" y="187.5" width="69.4" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><text x="603.6" y="197.5" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.50–4.75</text><text x="166.0" y="226.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >浦银国际</text><rect x="455.7" y="216.5" width="69.4" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><text x="534.1" y="226.5" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.25–4.50</text><text x="166.0" y="255.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >国盛证券</text><rect x="455.7" y="245.5" width="69.4" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><text x="534.1" y="255.5" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.25–4.50</text><text x="166.0" y="284.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >民银证券</text><rect x="455.7" y="274.5" width="138.9" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><text x="603.6" y="284.5" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.25–4.75</text><text x="166.0" y="313.5" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >花旗（降息情景）</text><rect x="247.4" y="303.5" width="69.4" height="12" rx="6" fill="#c0603f" opacity="0.9"/><text x="325.9" y="313.5" font-size="11" fill="#c0603f" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3.50–3.75</text></svg></div>
+    <figcaption>注：区间条为机构预测的目标区间，圆点为单点预测；虚线为 2026 年 12 月点阵图的 2027 年中值。“市场定价”为联邦基金利率期货隐含的终端利率（冠通期货整理，落点在 2027 年中）。花旗情形为 1 月加息后结束本轮紧缩，随后于 6 月、9 月、11 月各降息 25bp。资料来源：各机构报告，Snail-Bird Investment 整理。</figcaption>
+    <div class="legend"><span><i style="background:#123a5c"></i>官方与市场定价</span><span><i style="background:#b08a3e"></i>中资机构</span><span><i style="background:#c0603f"></i>降息情形</span><span><i style="background:#8fa3b8"></i>2026 年末水平</span></div>
+  </figure>
+
+  <h3>影响加息路径的三个因素</h3>
+  <div class="chain"><b>通胀：</b>核心 PCE 同比仍在 2.5% 以上，关税推升的耐用品价格与能源价格叠加，使通胀由结构性上行转为全面上行。<span class="arrow">→</span> 往前看，2026 年 3 月的油价高基数将在 2027 年二季度后明显压低同比读数，届时继续加息的必要性下降（格林大华期货）。</div>
+  <div class="chain"><b>AI 资本开支：</b>美国增长的动力正由“财政退税＋AI 投资”的双轮转向 AI 单轮。<span class="arrow">→</span> 民银证券设两种情形：AI 资本开支增速维持 40%，上半年仍有一次加息；增速回落至 20%，则 1 月的加息即为本轮终点。</div>
+  <div class="chain"><b>就业：</b>11 月非农意外转负、失业率回落至 4.0%，就业尚不构成加息的掣肘；但实际工资同比降至 -0.8%、领先指标同比降至 -0.8%，2027 年一季度失业率可能转为上行（消费展望纪要）。</div>
+
+  <h3>主要央行 2027 年政策路径</h3>
+  <table class="t">
+    <thead><tr><th style="width:14%">经济体 / 央行</th><th style="width:20%">2026 年末政策利率</th><th style="width:36%">2027 年路径</th><th>机构与依据</th></tr></thead>
+    <tbody>
+      <tr><td>美联储</td><td>4.00%—4.25%<br><small>2026 年累计加息 50bp</small></td><td>再加息 1—2 次后暂停，集中在上半年；下半年能否讨论降息取决于核心通胀与就业</td><td>国盛证券（一季度加息 25bp 至 4.25%—4.50%，“恰好收回”2025 年三次降息）；浦银国际（上半年完成 50bp）；民银证券（1 月概率大、3 月按兵不动）；粤开证券（2 次至 4.50%—4.75%）；德意志银行（年末 4.625%）</td></tr>
+      <tr><td>欧洲央行</td><td>存款便利利率 2.50%</td><td>加息 1 次至 2.75%，或在上半年完成；四季度存在转向降息的可能</td><td>德意志银行（2027 年末 2.75%）；粤开证券（欧、日、英各加 1 次）；西南证券（2026 年 12 月已加息一次，2027Q4 逐步转向降息）</td></tr>
+      <tr><td>日本央行</td><td>政策利率 1.25%</td><td>继续加息，2027 年末至 1.75%，终端利率向 2.0% 靠拢</td><td>德意志银行（1.25%→1.75%）；西南证券（终端利率趋于 2.0%）；宽财政与紧货币并行以应对输入性通胀</td></tr>
+      <tr><td>英国央行</td><td>银行利率 4.00%</td><td>加息 1 次至 4.25%</td><td>德意志银行（2027 年末 4.25%）；粤开证券（各加 1 次）</td></tr>
+    </tbody>
+  </table>
+
+  <h3>增长：美国温和放缓，欧日低速运行</h3>
+  <figure>
+    <div class="fig-title">图表2：2027 年主要经济体实际 GDP 增速预测（%）</div>
+    <div class="fig-box"><svg viewBox="0 0 760 292" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2027年主要经济体实际GDP增速预测" style="display:block;max-width:760px;margin:0 auto"><line x1="44" y1="250.0" x2="740" y2="250.0" stroke="#c3d0de" stroke-width="1"/><text x="34.0" y="254.0" font-size="10.5" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0</text><line x1="44" y1="206.0" x2="740" y2="206.0" stroke="#e3e9f1" stroke-width="1"/><text x="34.0" y="210.0" font-size="10.5" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >1</text><line x1="44" y1="162.0" x2="740" y2="162.0" stroke="#e3e9f1" stroke-width="1"/><text x="34.0" y="166.0" font-size="10.5" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >2</text><line x1="44" y1="118.0" x2="740" y2="118.0" stroke="#e3e9f1" stroke-width="1"/><text x="34.0" y="122.0" font-size="10.5" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3</text><line x1="44" y1="74.0" x2="740" y2="74.0" stroke="#e3e9f1" stroke-width="1"/><text x="34.0" y="78.0" font-size="10.5" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4</text><line x1="44" y1="30.0" x2="740" y2="30.0" stroke="#e3e9f1" stroke-width="1"/><text x="34.0" y="34.0" font-size="10.5" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >5</text><rect x="79.6" y="100.4" width="30" height="149.6" rx="3" fill="#123a5c"/><text x="94.6" y="93.4" font-size="11" fill="#123a5c" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3.4</text><rect x="117.6" y="96.0" width="30" height="154.0" rx="3" fill="#b08a3e"/><text x="132.6" y="89.0" font-size="11" fill="#b08a3e" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >3.5</text><text x="113.6" y="272.0" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >全球</text><rect x="218.8" y="148.8" width="30" height="101.2" rx="3" fill="#123a5c"/><text x="233.8" y="141.8" font-size="11" fill="#123a5c" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >2.3</text><rect x="256.8" y="148.8" width="30" height="101.2" rx="3" fill="#b08a3e"/><text x="271.8" y="141.8" font-size="11" fill="#b08a3e" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >2.3</text><text x="252.8" y="272.0" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >美国</text><rect x="358.0" y="197.2" width="30" height="52.8" rx="3" fill="#123a5c"/><text x="373.0" y="190.2" font-size="11" fill="#123a5c" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >1.2</text><rect x="396.0" y="197.2" width="30" height="52.8" rx="3" fill="#b08a3e"/><text x="411.0" y="190.2" font-size="11" fill="#b08a3e" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >1.2</text><text x="392.0" y="272.0" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >欧元区</text><rect x="497.2" y="219.2" width="30" height="30.8" rx="3" fill="#123a5c"/><text x="512.2" y="212.2" font-size="11" fill="#123a5c" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0.7</text><rect x="535.2" y="210.4" width="30" height="39.6" rx="3" fill="#b08a3e"/><text x="550.2" y="203.4" font-size="11" fill="#b08a3e" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0.9</text><text x="531.2" y="272.0" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >日本</text><rect x="636.4" y="74.0" width="30" height="176.0" rx="3" fill="#123a5c"/><text x="651.4" y="67.0" font-size="11" fill="#123a5c" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.0</text><rect x="674.4" y="52.0" width="30" height="198.0" rx="3" fill="#b08a3e"/><text x="689.4" y="45.0" font-size="11" fill="#b08a3e" text-anchor="middle" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.5</text><text x="670.4" y="272.0" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >中国</text></svg></div>
+    <figcaption>注：IMF 数据引自中山证券《2027 年宏观经济展望：静观消长》；德意志银行数据出自《The House View: Snapshot 2027》（2026 年 11 月）。国内机构预测：美国 2.4%（东海期货）、2.2%（浦银国际，较 2026 年回落 0.3 个百分点）；中国 4.5%（东海期货、光大期货），目标 4.5%—5%（西南证券）。资料来源：各机构报告，Snail-Bird Investment 整理。</figcaption>
+    <div class="legend"><span><i style="background:#123a5c"></i>IMF</span><span><i style="background:#b08a3e"></i>德意志银行</span></div>
+  </figure>
+  <ul class="pts">
+    <li><b>美国：</b>软着陆仍是基准情形。2026 年春季退税对消费的额外提振难以重现，民主党掌控国会两院后新一轮财政刺激的落地难度上升，增长动能由双轮转为单轮；核心 PCE 同比预计由 3.1% 回落至 2.7%，2027 年失业率 4.1%（美联储 2026 年 9 月经济预测）。</li>
+    <li><b>欧元区：</b>低速增长与能源价格冲击并存，2026 年四季度至 2027 年增长中枢约 1.1%—1.2%，能源成本是主要约束。</li>
+    <li><b>日本：</b>内需恢复偏慢，货币政策正常化继续推进，宽财政与紧货币的组合使日元汇率与套息交易成为独立的风险来源。</li>
+    <li><b>全球：</b>2027 年增速较 2026 年小幅回升（IMF 3.4%、德意志银行 3.5%），AI 资本开支扩张与局部冲突带来的需求收缩两股力量方向相反。</li>
+  </ul>
+</section>
+
+<!-- ============================= 02 中国 ============================= -->
+<section id="china">
+  <div class="sec-head"><span class="no">02</span><h2 class="serif">中国：增长中枢下移，政策托底，名义增长偏弱</h2></div>
+  <div class="verdict"><b>观点：</b>2027 年国内经济延续“外需降速、内需接力”的特征。出口与地产投资继续形成拖累，基建与制造业投资小幅回补，消费在低基数上温和修复；价格中枢下移使名义增长承压。我们预计增长目标设在 4.5% 左右，实际增速 4.5% 左右，节奏上呈现前低后高。</div>
+
+  <h3>主要机构观点</h3>
+  <table class="t">
+    <thead><tr><th style="width:17%">机构 / 日期</th><th>核心观点与关键数据</th></tr></thead>
+    <tbody>
+      <tr><td>东海期货<small>2026-12-18</small></td><td>GDP 增长 4.5% 左右、全年“前低后高”；GDP 平减指数回落至 0.5% 左右，名义 GDP 增速约 5%；社零增长 3.5%—4.5%，服务零售增长 5% 左右，最终消费对 GDP 贡献率维持 60% 以上。人民币兑美元看至 6.30；A 股“政策底已现、市场底待验证”，债市利率低位震荡，商品价格中枢整体下移、分化加剧。</td></tr>
+      <tr><td>光大期货<small>2026-12-14</small></td><td>增长目标设在 4.5% 左右；出口增速由 2026 年约 22% 回落至 6%—11%；固定资产投资降幅收窄至 -1.0%，其中地产 -20%、制造业 +3.0%、基建 +2.0%；社零增长 2.0% 左右，“低基数下修复而非趋势反转”。CPI 中枢约 0.7%，PPI 中枢约 0.5%（区间 0.2%—1.2%），平减指数约 0.7%，名义 GDP 增速约 5.2%。</td></tr>
+      <tr><td>西南证券<small>2026-12-17</small></td><td>增长目标预计维持 4.5%—5%；制造业投资增速有望回正，广义基建回升至 3.5% 左右，地产投资约 -18%；社零乐观预期回升至 2.5% 左右；CPI 平稳略降至 0.7%，PPI 回升至 1.5% 左右；出口（美元口径）增速回落至 10% 左右。财政：赤字率约 4%、新增专项债约 4.6 万亿元、超长期特别国债约 1.2 万亿元、政策性金融工具或扩容至 1 万亿元。货币：降息 1—2 次、单次约 10BP，降准幅度有望达 50BP，降准或先于降息，并可能以结构性降准为主。</td></tr>
+      <tr><td>浦银国际<small>2026-12-04</small></td><td>赤字率持平 4.0% 左右、赤字规模约 6.2 万亿元；超长期特别国债 1.3—1.5 万亿元；新增地方专项债 4.4—4.7 万亿元；三项合计约 12.0—12.5 万亿元（2026 年 11.59 万亿元）。扩内需仍是主线，但侧重点由耐用品补贴转向投资与民生；以旧换新延续但补贴额度或低于 2026 年的 2500 亿元。基建与 AI 相关投资是主要抓手，“六张网”、算力网、雅下水电进入集中建设期。</td></tr>
+      <tr><td>联储证券<small>2026-12-08</small></td><td>2027 年宏观政策大概率保持支持倾向，延续更加积极的财政政策与适度宽松的货币政策；财政更强调中央作用与支出效率，货币仍有一定降息降准空间。外需名义增速回落后，稳增长需要国内需求提供更多接续。</td></tr>
+      <tr><td>国投期货<small>2026-12-22</small></td><td>宏观核心在于美联储如何稳妥回归政策目标（通胀回落至合意区间、同时避免硬着陆）；中美“建设性战略稳定关系”下地缘风险失控概率下降，但联储与市场博弈延续。股市极致分化行情或明显修正，消费与科技两条主线交替，继续以红利与高现金流板块为底仓；国债全年方向偏多但幅度克制；商品中农产品保留结构性多头、能化供应紧张渐进式修复、金属受实际利率压制。</td></tr>
+      <tr><td>冠通期货<small>2026-12-28</small></td><td>大宗商品框架：“货币定节奏、供给筑支撑、需求排强弱”。货币先抑后扬，上半年防守、下半年争收益；供给端受资本开支不足、资源民族主义、“反内卷”能耗标准约束；需求强弱排序为有色＞农产品与贵金属＞化工与能源＞黑色。原油地缘溢价退潮、价格重心下移。</td></tr>
+      <tr><td>国盛证券<small>2026-12-15 / 12-22</small></td><td>A 股“震荡整固、稳中求变”；预计 2027 年全 A / 非金融业绩增速边际回落但仍维持增长，全年落在 6%—10%；科技及周期板块对全 A 利润的边际贡献可能下降，中游制造板块提供支撑。关注全球库存周期、国内库存周期、全球科技周期三条线索。</td></tr>
+      <tr><td>平安证券<small>2026-12-17</small></td><td>聚焦新旧动能转换、产业结构调整、企业盈利来源变化、出口价格弹性、就业结构、物价与企业盈利，以及利率、汇率、货币与财政政策对资本市场的影响。</td></tr>
+    </tbody>
+  </table>
+
+  <figure>
+    <div class="fig-title">图表3：2027 年中国主要宏观指标预测区间（%）</div>
+    <div class="fig-box"><svg viewBox="0 0 760 334" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="中国2027年主要宏观指标机构预测区间" style="display:block;max-width:760px;margin:0 auto"><line x1="153.4" y1="16" x2="153.4" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="153.4" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >-20</text><line x1="231.9" y1="16" x2="231.9" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="231.9" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >-15</text><line x1="310.5" y1="16" x2="310.5" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="310.5" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >-10</text><line x1="389.0" y1="16" x2="389.0" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="389.0" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >-5</text><line x1="467.5" y1="16" x2="467.5" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="467.5" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0</text><line x1="546.1" y1="16" x2="546.1" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="546.1" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >5</text><line x1="624.6" y1="16" x2="624.6" y2="304" stroke="#e3e9f1" stroke-width="1"/><text x="624.6" y="320.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >10</text><line x1="467.5" y1="16" x2="467.5" y2="304" stroke="#b9c7d6" stroke-width="1.2"/><text x="656.0" y="304.0" font-size="10" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >%</text><text x="110.0" y="47.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >GDP 增速</text><rect x="538.2" y="37.0" width="8.0" height="12" rx="6" fill="#123a5c" opacity="0.9"/><circle cx="538.2" cy="43.0" r="3" fill="#fff" opacity="0.85"/><circle cx="546.1" cy="43.0" r="3" fill="#fff" opacity="0.85"/><text x="556.1" y="47.0" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4.5–5.0</text><text x="110.0" y="77.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >社会消费品零售</text><rect x="498.9" y="67.0" width="39.3" height="12" rx="6" fill="#123a5c" opacity="0.9"/><circle cx="498.9" cy="73.0" r="3" fill="#fff" opacity="0.85"/><circle cx="538.2" cy="73.0" r="3" fill="#fff" opacity="0.85"/><text x="548.2" y="77.0" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >2.0–4.5</text><text x="110.0" y="107.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >出口（美元计）</text><rect x="561.8" y="97.0" width="78.5" height="12" rx="6" fill="#123a5c" opacity="0.9"/><circle cx="561.8" cy="103.0" r="3" fill="#fff" opacity="0.85"/><circle cx="640.3" cy="103.0" r="3" fill="#fff" opacity="0.85"/><text x="650.3" y="107.0" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >6–11</text><text x="110.0" y="137.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >CPI</text><circle cx="478.5" cy="133.0" r="5.6" fill="#b08a3e" stroke="#fff" stroke-width="1.5"/><text x="488.5" y="137.0" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0.7</text><text x="110.0" y="167.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >PPI</text><rect x="475.4" y="157.0" width="15.7" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><circle cx="475.4" cy="163.0" r="3" fill="#fff" opacity="0.85"/><circle cx="491.1" cy="163.0" r="3" fill="#fff" opacity="0.85"/><text x="501.1" y="167.0" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0.5–1.5</text><text x="110.0" y="197.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >名义 GDP</text><rect x="546.1" y="187.0" width="8.0" height="12" rx="6" fill="#b08a3e" opacity="0.9"/><circle cx="546.1" cy="193.0" r="3" fill="#fff" opacity="0.85"/><circle cx="549.2" cy="193.0" r="3" fill="#fff" opacity="0.85"/><text x="559.2" y="197.0" font-size="11" fill="#b08a3e" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >5.0–5.2</text><text x="110.0" y="227.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >地产投资</text><rect x="153.4" y="217.0" width="31.4" height="12" rx="6" fill="#c0603f" opacity="0.9"/><circle cx="153.4" cy="223.0" r="3" fill="#fff" opacity="0.85"/><circle cx="184.8" cy="223.0" r="3" fill="#fff" opacity="0.85"/><text x="194.8" y="227.0" font-size="11" fill="#c0603f" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >−20 ～ −18</text><text x="110.0" y="257.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >基建投资</text><rect x="498.9" y="247.0" width="23.6" height="12" rx="6" fill="#123a5c" opacity="0.9"/><circle cx="498.9" cy="253.0" r="3" fill="#fff" opacity="0.85"/><circle cx="522.5" cy="253.0" r="3" fill="#fff" opacity="0.85"/><text x="532.5" y="257.0" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >2.0–3.5</text><text x="110.0" y="287.0" font-size="11.5" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >制造业投资</text><rect x="467.5" y="277.0" width="47.1" height="12" rx="6" fill="#123a5c" opacity="0.9"/><circle cx="467.5" cy="283.0" r="3" fill="#fff" opacity="0.85"/><circle cx="514.6" cy="283.0" r="3" fill="#fff" opacity="0.85"/><text x="524.6" y="287.0" font-size="11" fill="#123a5c" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0–3</text></svg></div>
+    <figcaption>注：区间由东海期货、光大期货、西南证券的预测拼接而成。CPI 三家机构均为 0.7%；名义 GDP 为东海期货 5.0%、光大期货 5.2%；制造业投资为光大期货 +3.0%、西南证券“有望回正”（以 0 为下沿）。固定资产投资总额仅光大期货给出 -1.0%，未单独绘出。资料来源：各机构报告，Snail-Bird Investment 整理。</figcaption>
+    <div class="legend"><span><i style="background:#123a5c"></i>增长与投资</span><span><i style="background:#b08a3e"></i>价格</span><span><i style="background:#c0603f"></i>地产投资</span></div>
+  </figure>
+
+  <h3>政策：财政加力提效，货币宽松但节奏克制</h3>
+  <table class="t">
+    <thead><tr><th style="width:16%">政策变量</th><th style="width:44%">机构读数</th><th>口径与依据</th></tr></thead>
+    <tbody>
+      <tr><td>赤字率</td><td>4.0% 左右，赤字规模约 6.2 万亿元</td><td>浦银国际；西南证券亦为约 4%</td></tr>
+      <tr><td>超长期特别国债</td><td>1.3—1.5 万亿元（浦银）／约 1.2 万亿元（西南）</td><td>浦银国际、西南证券</td></tr>
+      <tr><td>新增专项债</td><td>4.4—4.7 万亿元（浦银）／约 4.6 万亿元（西南）</td><td>浦银国际、西南证券</td></tr>
+      <tr><td>准财政工具</td><td>政策性金融工具或扩容至 1 万亿元</td><td>西南证券（不计入赤字口径）</td></tr>
+      <tr><td>合计规模</td><td>12.0—12.5 万亿元，较 2026 年 11.59 万亿元增 0.4—0.9 万亿元（+3.5%—+7.9%）</td><td>浦银国际</td></tr>
+      <tr><td>支出方向</td><td>由耐用品补贴转向投资与民生；以旧换新延续但额度或低于 2500 亿元；抓手为基建、AI、“六张网”、算力网、雅下水电</td><td>浦银国际、联储证券（更强调中央作用与支出效率）</td></tr>
+      <tr><td>货币</td><td>降息 1—2 次、单次约 10BP，降准 50BP，降准或先于降息，或以结构性降准为主，降息可能落在下半年</td><td>西南证券；联储证券（保持支持倾向）</td></tr>
+      <tr><td>利率终值</td><td>7 天 OMO 利率维持 1.25% 不变</td><td>德意志银行（与国内机构降息预期形成分歧）</td></tr>
+    </tbody>
+  </table>
+
+  <figure>
+    <div class="fig-title">图表4：2026 年与 2027 年赤字、特别国债与新增专项债规模（万亿元）</div>
+    <div class="fig-box"><svg viewBox="0 0 760 176" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2026年与2027年赤字、特别国债与新增专项债规模对比" style="display:block;max-width:760px;margin:0 auto"><line x1="96.0" y1="14" x2="96.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="96.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >0</text><line x1="172.0" y1="14" x2="172.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="172.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >2</text><line x1="248.0" y1="14" x2="248.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="248.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >4</text><line x1="324.0" y1="14" x2="324.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="324.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >6</text><line x1="400.0" y1="14" x2="400.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="400.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >8</text><line x1="476.0" y1="14" x2="476.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="476.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >10</text><line x1="552.0" y1="14" x2="552.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="552.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >12</text><line x1="628.0" y1="14" x2="628.0" y2="142" stroke="#e3e9f1" stroke-width="1"/><text x="628.0" y="162.0" font-size="10" fill="#94a6b8" text-anchor="middle" font-weight="400" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >14</text><text x="628.0" y="142.0" font-size="10" fill="#94a6b8" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >万亿元</text><text x="82.0" y="49.0" font-size="12" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >2026 年</text><rect x="96" y="30" width="440.4" height="26" rx="4" fill="#a8bccf"/><text x="546.4" y="48.0" font-size="11.5" fill="#6c829a" text-anchor="start" font-weight="600" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >11.59</text><text x="82.0" y="101.0" font-size="12" fill="#2c3e50" text-anchor="end" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >2027 年 E</text><rect x="96.0" y="82" width="234.1" height="26" rx="3" fill="#123a5c"/><text x="213.8" y="99.5" font-size="10" fill="#fff" text-anchor="middle" font-weight="600" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >6.2</text><rect x="331.6" y="82" width="51.7" height="26" rx="3" fill="#b08a3e"/><text x="358.2" y="99.5" font-size="10" fill="#fff" text-anchor="middle" font-weight="600" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >1.3–1.5</text><rect x="384.8" y="82" width="171.4" height="26" rx="3" fill="#6f9bc4"/><text x="471.2" y="99.5" font-size="10" fill="#fff" text-anchor="middle" font-weight="600" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >4.4–4.7</text><text x="567.7" y="100.0" font-size="11.5" fill="#b08a3e" text-anchor="start" font-weight="700" font-family="Bahnschrift,DIN Alternate,Helvetica Neue,Arial,sans-serif" >12.0–12.5</text><text x="567.7" y="116.0" font-size="9.5" fill="#7d8fa3" text-anchor="start" font-weight="400" font-family="Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif" >较 2026 年 +0.4–0.9 万亿</text></svg></div>
+    <figcaption>注：2027 年分项取区间中值（特别国债 1.4 万亿元、专项债 4.55 万亿元）示意，合计按浦银国际区间 12.0—12.5 万亿元标注；2026 年三项合计 11.59 万亿元。西南证券的替代口径为赤字率 4%、专项债 4.6 万亿元、特别国债 1.2 万亿元，另设政策性金融工具 1 万亿元。资料来源：浦银国际、西南证券，Snail-Bird Investment 整理。</figcaption>
+    <div class="legend"><span><i style="background:#a8bccf"></i>2026 年合计</span><span><i style="background:#123a5c"></i>赤字 6.2</span><span><i style="background:#b08a3e"></i>超长期特别国债 1.3—1.5</span><span><i style="background:#6f9bc4"></i>新增地方专项债 4.4—4.7</span></div>
+  </figure>
+
+</section>
+
+<!-- ============================= 03 共识与分歧 ============================= -->
+<section id="views">
+  <div class="sec-head"><span class="no">03</span><h2 class="serif">共识与分歧：方向一致，读数有别</h2></div>
+  <div class="verdict"><b>观点：</b>方向上的一致程度明显高于分歧：增长下台阶、外需降速、价格温和、政策不转向、海外紧缩未结束，五项判断基本无争议；资产判断的差异主要体现在强弱排序上。分歧集中在读数：社零预测最大相差逾一倍，PPI 相差 1 个百分点，美联储终点相差 25—50bp，地产投资相差 2 个百分点。</div>
+
+  <div class="cols">
+    <div class="panel">
+      <h4><em>共识</em>六个方面基本一致</h4>
+      <ol class="pts">
+        <li><b>增长：</b>目标 4.5% 左右，实际增速 4.5% 左右，节奏前低后高。</li>
+        <li><b>外需：</b>出口增速由 2026 年约 22% 回落至 6%—11%。</li>
+        <li><b>价格：</b>CPI 约 0.7%，PPI 0.5%—1.5%，平减指数 0.5%—0.7%，名义 GDP 约 5%。</li>
+        <li><b>政策：</b>更加积极的财政政策与适度宽松的货币政策延续，财政更强调效率与中央加杠杆。</li>
+        <li><b>海外货币：</b>2027 年再加息 1—2 次、上半年完成，年内不降息，降息门槛较高。</li>
+        <li><b>资产：</b>权益以结构性机会为主，债市偏多但空间有限，商品价格中枢下移。</li>
+      </ol>
+    </div>
+    <div class="panel gold">
+      <h4><em>分歧</em>五处读数差异</h4>
+      <ul class="pts">
+        <li><b>美联储终点：</b>4.25%—4.50%（国盛、浦银、民银）对 4.50%—4.75%（粤开）；点阵图与市场定价 4.625%；花旗认为 1 月为最后一次加息，并于 6 月、9 月、11 月各降息 25bp 至 3.50%—3.75%。</li>
+        <li><b>社零：</b>2.0%（光大）／2.5%（西南）／3.5%—4.5%（东海），差异来自服务消费假设、统计口径与以旧换新退坡幅度。</li>
+        <li><b>PPI：</b>0.5%（光大）对 1.5%（西南），主要对应油价假设差异（德意志银行预计布伦特 2027 年末 70 美元/桶）。</li>
+        <li><b>地产与出口：</b>地产投资 -20%（光大）对 -18%（西南）；出口 6%—11%（光大）对 10%（西南）。</li>
+        <li><b>汇率与利率：</b>人民币 6.30（东海）对 6.6—6.7（全球宏观展望纪要）；10 年期美债 4.80%（浦银）对 5.05%（德意志银行）；7 天 OMO 利率西南证券预计降息、德意志银行预计维持 1.25%。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>分歧的来源：同一变量对应不同假设</h3>
+  <table class="t">
+    <thead><tr><th style="width:16%">议题</th><th style="width:44%">分歧各方</th><th>对应的假设差异</th></tr></thead>
+    <tbody>
+      <tr><td>美联储 2027 终点</td><td>4.25%—4.50%（国盛、浦银、民银）｜4.50%—4.75%（粤开）｜4.625%（点阵图、德银）｜3.50%—3.75%（花旗）</td><td>核心 PCE 是 2.5%（美联储）还是 2.4%（花旗）；PCE 口径是否存在 AI 相关价格高估；AI 资本开支增速是 40% 还是 20%；2027 年二季度后油价基数能否显著压低通胀同比。</td></tr>
+      <tr><td>消费修复高度</td><td>2.0%（光大）｜2.5%（西南）｜3.5%—4.5%（东海）</td><td>以旧换新额度（2026 年 2500 亿元→2027 年偏低）对耐用品消费的透支；服务零售能否维持 5% 左右；居民收入与就业预期的修复速度。</td></tr>
+      <tr><td>价格与盈利</td><td>PPI 0.5%（光大）对 1.5%（西南）；名义 GDP 5.0%（东海）对 5.2%（光大）</td><td>布伦特 2027 年末 70 美元（德银）与地缘溢价退潮（冠通）的假设；“反内卷”对价格的抬升幅度；中下游利润率能否改善。</td></tr>
+      <tr><td>地产与固投</td><td>地产 -20%（光大）对 -18%（西南）；基建 +2.0% 对 +3.5%；制造业 +3.0% 对“回正”</td><td>财政资金形成实物工作量的速度；专项债与特别国债投向；地产销售与竣工的降幅假设。</td></tr>
+      <tr><td>汇率与利率</td><td>人民币 6.30（东海）对 6.6—6.7（纪要）；美元指数约 100（浦银、纪要）；美债 10Y 4.80%（浦银）对 5.05%（德银）</td><td>美元见顶时点与实际利率路径；中美利差与资本流入；美联储改革（沃什五大工作组）对规则的重塑。</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================= 04 大类资产 ============================= -->
+<section id="assets">
+  <div class="sec-head"><span class="no">04</span><h2 class="serif">大类资产：总量机会有限，结构重于方向</h2></div>
+  <div class="verdict"><b>观点：</b>2027 年各类资产缺乏单边趋势，收益更多来自结构。权益以红利与高现金流资产为底仓，科技与消费交替表现；利率债方向偏多但空间受限；商品的关键变量是供给与货币节奏，而非总需求；汇率的核心是美元见顶的时点。</div>
+  <table class="t">
+    <thead><tr><th style="width:15%">资产</th><th style="width:47%">机构判断</th><th>关键读数</th></tr></thead>
+    <tbody>
+      <tr><td>A 股</td><td>震荡整固、稳中求变；极致分化行情或明显修正，消费与科技两条主线交替，以红利与高现金流资产作底仓</td><td>全 A / 非金融净利增速 6%—10%（国盛证券）；“政策底已现、市场底待验证”（东海期货）</td></tr>
+      <tr><td>美股</td><td>软着陆为基准情形，盈利仍有支撑，AI 交易回调与利率高位可能放大波动</td><td>标普 500 2027 年末 9,000 点（德银，较当前 7,345 点 +22%）；纳斯达克 100、费半已明显回调（民银）</td></tr>
+      <tr><td>中国利率债</td><td>全年方向偏多、幅度克制；利率低位震荡</td><td>国投期货、东海期货</td></tr>
+      <tr><td>美债</td><td>高位震荡后温和回落，中枢上移与见顶并存</td><td>10Y 中枢 4.80%（浦银）／4.95%→5.05%（德银，2027 年末）</td></tr>
+      <tr><td>原油</td><td>地缘溢价退潮、价格重心下移；能化供应紧张渐进式修复</td><td>布伦特 95→90→70 美元、WTI 82→82→67 美元（德意志银行；当前→2027 年一季度→2027 年四季度）</td></tr>
+      <tr><td>有色 / 农产品</td><td>需求强弱：有色＞农产品与贵金属＞化工与能源＞黑色；农产品保留结构性多头，金属受实际利率压制</td><td>冠通期货、国投期货</td></tr>
+      <tr><td>黄金</td><td>实际利率见顶后修复，央行购金与去美元化提供中期支撑</td><td>3,626→4,600→5,000 美元（德银，2027 年末目标较当前 +38%）</td></tr>
+      <tr><td>汇率</td><td>人民币小幅偏强，美元高位后回落；日元升值幅度可能超预期</td><td>人民币 6.30（东海）／6.6—6.7（纪要）；美元指数约 100（浦银）；EUR/USD 1.08→1.15、USD/JPY 173→145（德银）</td></tr>
+    </tbody>
+  </table>
+  <div class="cols">
+    <div class="panel">
+      <h4><em>节奏</em>一季度偏防御，下半年关注拐点</h4>
+      <ul class="pts">
+        <li><b>一季度：</b>联邦基金利率期货隐含 1 月加息概率 85%、3 月前累计加息 50bp 概率 61.7%，美债收益率与美元偏强，商品承压。</li>
+        <li><b>二季度：</b>油价基数抬高带动同比通胀回落，加息预期见顶，实际利率先于政策利率见顶。</li>
+        <li><b>下半年：</b>若核心通胀回落延续，市场或开始定价 2028 年降息，成长风格与贵金属有望修复，美元温和回落。</li>
+      </ul>
+    </div>
+    <div class="panel gold">
+      <h4><em>情景</em>三种情形下的资产含义</h4>
+      <ul class="pts">
+        <li><b>基准（加息 1—2 次后暂停）：</b>利率高位维持，权益偏结构，债券偏多但空间有限，商品分化，美元高位震荡后回落。</li>
+        <li><b>乐观（AI 资本开支增速降至 20%）：</b>加息在 1 月即告结束，实际利率下行，成长股与黄金弹性较大，商品需求走弱。</li>
+        <li><b>风险（通胀黏性超预期、加息延续至二季度后）：</b>美元与实际利率再度上行，新兴市场流动性与国内货币政策空间受到约束。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= 05 风险 ============================= -->
+<section id="risk">
+  <div class="sec-head"><span class="no">05</span><h2 class="serif">风险提示</h2></div>
+  <div class="risk">
+    <h4>主要风险因素</h4>
+    <ol>
+      <li><b>海外紧缩超预期：</b>若通胀黏性超预期，加息延续至二季度以后，或降息时点推迟至 2028 年，全球风险资产与新兴市场流动性将承压。</li>
+      <li><b>油价上行：</b>若美伊冲突与霍尔木兹海峡局势反复、布伦特原油回升至 90 美元/桶以上，2027 年通胀回落的路径将被推迟。</li>
+      <li><b>AI 资本开支放缓：</b>若投资增速由 40% 降至 20%，美国增长的支撑力量减弱，并沿科技产业链传导至出口与制造业投资。</li>
+      <li><b>美国财政与政治不确定性：</b>两党博弈可能影响财政拨款节奏，债务利息支出上升进一步压缩财政空间。</li>
+      <li><b>日本货币政策正常化快于预期：</b>若日元大幅升值至 145 附近，套息交易平仓可能带来跨境资金波动。</li>
+      <li><b>贸易与关税：</b>关税升级或豁免扩大均有可能，出口回落幅度取决于此。</li>
+      <li><b>国内政策节奏：</b>若刺激力度不及预期或退出过早，基建实物工作量可能慢于预期。</li>
+      <li><b>地产风险：</b>销售、竣工与信用风险若再度扩大，将拖累固定资产投资与银行资产质量。</li>
+      <li><b>统计与口径：</b>核心 PCE 中 AI 相关价格的测量争议、服务消费与社零口径差异，可能放大读数层面的分歧。</li>
+    </ol>
+  </div>
+</section>
+
+<div class="foot">
+  <h4>主要资料来源</h4>
+  <ol>
+    <li>东海期货《宏观 2027 年年度策略报告：潮平岸阔，静待潮生》2026-12-18</li>
+    <li>光大期货《2027 年度宏观报告：宏观新序定势》2026-12-14</li>
+    <li>西南证券《2027 年宏观经济与政策展望：蓄势谋新，重塑增长》2026-12-17</li>
+    <li>浦银国际《2027 年宏观经济展望：AI 扩张减速与政策分化中的中美再平衡》2026-12-04</li>
+    <li>联储证券《2027 年宏观年度展望：自有到来风》2026-12-08</li>
+    <li>国投期货《2027 年度策略报告：旧序更章，寻迹待成》2026-12-22</li>
+    <li>冠通期货《宏观 2027 年报：平流无石处，更需人兢慎》2026-12-28</li>
+    <li>国盛证券《A 股 2027 年策略展望：震荡整固，稳中求变》2026-12-15；《两阶段修复的不同底色》2026-12-22</li>
+    <li>平安证券《2027 年宏观总量年度策略报告：芳林新叶催陈叶》2026-12-17</li>
+    <li>国盛证券《年度策略：备豫不虞——2027 年海外宏观展望》2026-12-21</li>
+    <li>国盛证券《宏观点评：美国 11 月 CPI 全面符合预期，美股为何大跌？》2026-12-16</li>
+    <li>民银证券《2027 年海外宏观形势展望：时代变局下的全球经济》2026-12-20</li>
+    <li>民银证券《海外宏观周报（2026 年第 49 期）：2027 年全球经济将面临哪些重大风险》2026-12-28</li>
+    <li>粤开证券《展望 2027：AI 如何重塑美国经济的过去与未来》2026-12-13</li>
+    <li>粤开证券《展望 2027：新一轮全球货币紧缩周期的特征及影响》2026-12-10</li>
+    <li>东吴证券《2027 年度展望之海外宏观：AI 降速、颠簸增长与政策拐点》2026-12-04</li>
+    <li>德意志银行《The House View：Snapshot 2027》2026-11</li>
+    <li>格林大华期货《全球经济和大类资产年报：2027：美国迈向超级智能》2026-12-29</li>
+    <li>中山证券《2027 年宏观经济展望：静观消长》2026-12-19（引 IMF 预测）</li>
+    <li>全球宏观与大类资产展望纪要《2027 年全球宏观与大类资产展望》2026-12-02（未署名）</li>
+    <li>消费总量展望纪要《总量视角看消费》2026-12-28（未署名）</li>
+  </ol>
+  <div class="disc">本报告基于公开研究资料与机构观点整理，由 Snail-Bird Investment 整理分享，不构成投资建议。不同机构的预测基于各自假设，实际结果可能存在差异；纪要类材料为电话会议转写，个别专有名词已按上下文语义校正。<br>
+    免责声明：Snail-Bird Investment针对网络内容的整合分享。
+  </div>
+</div>
+
+</div>
+</body>
+</html>
